@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Recaps/Session 9 Recap.md",
+                "file": "Raw Notes/Session 10.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Session 9 Recap"
+              "title": "Session 10"
             }
           }
         ]
@@ -182,7 +182,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -198,6 +199,8 @@
   },
   "active": "1b68223990a6f798",
   "lastOpenFiles": [
+    "Recaps/Session 9 Recap.md",
+    "Raw Notes/Session 10.md",
     "Raw Notes/Session 9.md",
     "Quests/Find Azura Dawnveil.md",
     "Locations/Skyhorn.md",
@@ -208,7 +211,6 @@
     "NPCs/Azura Dawnveil.md",
     "Factions/Dawnveil Family.md",
     "Lore/Umberlee.md",
-    "Recaps/Session 9 Recap.md",
     "Sessions/Session 9.md",
     "Recaps/Session 8 Recap.md",
     "Recaps/Session 7 Recap.md",
@@ -223,7 +225,6 @@
     "The Black Key/The Black Key.md",
     "NPCs/Paradox.md",
     "Raw Notes/Session 8.md",
-    "Items/Alchemy Jug.md",
     "Plans",
     "Events",
     "Quests",
