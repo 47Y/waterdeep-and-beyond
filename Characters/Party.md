@@ -34,7 +34,7 @@ During [[Session 7]], the original one-season contract elapsed. The whole party 
 - The planned [[Planned Six-Month Downtime|six-month downtime]] was completed during [[Session 7]]. Based on current player recollection, all proposed activities occurred.
 - After interviewing with the [[Lords of Waterdeep]], [[Dick Mixon]] became Open Lord. [[Laeral Silverhand]] now serves as an advisor; no other role was disclosed to the players.
 - Dick's formal investiture took place during [[Session 8]], followed by the grand opening of [[The Black Key]].
-- During the investiture, each of Dick's five companions received an [[Earring of Message]] and two [[Clockwork Amulet|Clockwork Amulets]]. [[Cordan]] also received a [[Survival Mantle]], while Joe's additional personal gift remains unidentified.
+- During the investiture, each of Dick's five companions received an [[Earring of Message]] and two [[Clockwork Amulet|Clockwork Amulets]]. [[Cordan]] also received a [[Survival Mantle]] and [[Mr. T (Tathlynd)]] a [[Flying Broom]], while Joe's additional personal gift remains unidentified.
 
 ## Faction Memberships
 
@@ -50,6 +50,8 @@ The perpetrators of the [[Investigate the Bank Robberies|bank robberies]] being 
 The party's investigation established that [[Lord Zulpair]] paid guards to provoke the attack on the [[Dawnveil Family]], who were legitimate merchants rather than pirates. About a dozen guards were implicated and arrested. See [[Investigate Lord Zulpair]].
 
 [[Azura Dawnveil]], Twizzle's grandmother, survived and was last known to have been taken to Zulpair. The party has reached [[Skyhorn]] to [[Find Azura Dawnveil|search for her]] and continue investigating Zulpair's suspiciously cheap lighthouse purchase.
+
+In [[Session 10]], the party fought twelve eelfolk at Skyhorn and learned from its [[Skyhorn Lighthouse Keeper|keeper]] that an unidentified person is restrained in the basement behind a hidden trapdoor.
 
 [[Cordan]] also identified a [[Hooded Cubic Gate Observer|hooded observer]] showing unusual interest in [[Laeral's Cubic Gate]].
 

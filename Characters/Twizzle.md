@@ -109,6 +109,10 @@ tags:
 - Recognized [[Skyhorn]] as a functional lighthouse that should have cost much more than Zulpair paid.
 - Traveled with the party to Skyhorn to continue investigating and search for [[Azura Dawnveil|her grandmother]].
 
+### Session 10
+
+- Followed [[Joe Bauers]] through [[Skyhorn]]'s front door to fight the eelfolk.
+
 ## Mechanical Snapshot
 
 Level 2 snapshot imported from [[Raw Notes/fvtt-Actor-twizzle-X2RoslrAWh7zbnGc.json]] on 2026-10-03. Updated level 5 mechanics have not yet been provided.

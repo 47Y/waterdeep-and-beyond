@@ -124,6 +124,7 @@ tags:
 - Promised to make Waterdeep a center of commerce and trade whose prosperity would benefit the whole population.
 - Received unspecified gifts from nobles.
 - Gave each of his five companions an [[Earring of Message]] and two [[Clockwork Amulet|Clockwork Amulets]], and gave [[Cordan]] a [[Survival Mantle]]. Joe's additional personal gift remains unidentified.
+- Gave [[Mr. T (Tathlynd)]] a [[Flying Broom]].
 - Led the public procession to the grand opening of [[The Black Key]].
 - Paid Market food vendors to serve everyone for free and paid nearby taverns to close for the day.
 - Cast Revivify on [[Lilith D Gluv]]'s defeated arena opponent.
@@ -142,6 +143,12 @@ tags:
 - Obtained confessions implicating Zulpair and about a dozen guards in murdering legitimate merchants and falsifying the pirate story.
 - Had Fuski, Springmaul, and the other named guards arrested, then briefed the actual guard captain.
 - Cast Haste on [[Mr. T (Tathlynd)]] during the water elemental fight en route to [[Skyhorn]].
+
+### Session 10
+
+- Flew to the top of [[Skyhorn]] with [[Cordan]] on Mr. T's [[Flying Broom]]. Cordan then teleported him through a window.
+- Spoke with the [[Skyhorn Lighthouse Keeper|lighthouse keeper]] and opened the window for Cordan.
+- Attacked the eelfolk from the top of the lighthouse.
 
 ## Mechanical Snapshot
 

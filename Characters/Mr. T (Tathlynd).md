@@ -107,6 +107,7 @@ tags:
 ### Session 8
 
 - Received an [[Earring of Message]] and two [[Clockwork Amulet|Clockwork Amulets]] from [[Dick Mixon]] during the investiture ceremony.
+- Also received a [[Flying Broom]] from Dick during the ceremony.
 - Attended [[The Black Key]]'s grand opening.
 - Was the only party member who did not participate in [[Bagman's Bet]].
 
@@ -114,6 +115,11 @@ tags:
 
 - Spotted the active [[Skyhorn]] lighthouse and its unsecured, wind-blown door with [[Cordan]].
 - Dealt most of the damage to the water elemental attacking the hired ship while under Haste from [[Dick Mixon]].
+
+### Session 10
+
+- Flew to the top of [[Skyhorn]] on his [[Flying Broom]], which [[Cordan]] sent down to him, then attacked the eelfolk from the stairs.
+- Dropped 30 feet down the trapdoor ladder after three fleeing eelfolk and killed them before they could warn anyone below.
 
 ## Mechanical Snapshot
 

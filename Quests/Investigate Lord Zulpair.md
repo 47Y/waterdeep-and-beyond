@@ -25,6 +25,7 @@ During [[The Black Key]]'s grand opening, Zulpair approached [[Dick Mixon]] abou
 - [[Azura Dawnveil]] survived and was last known to have been taken to Zulpair.
 - [[Zulpair Business Records|Zulpair's business records]] revealed his suspiciously cheap purchase of [[Skyhorn]].
 - Zulpair confirmed to Dick that he is one of Waterdeep's Secret, or [[Lords of Waterdeep|Masked]], Lords.
+- The [[Skyhorn Lighthouse Keeper|Skyhorn lighthouse keeper]] works for Zulpair and said someone is restrained in the lighthouse basement behind a hidden trapdoor.
 
 The party has traveled to Skyhorn to continue the investigation and [[Find Azura Dawnveil|search for Azura]].
 

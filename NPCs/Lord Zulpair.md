@@ -33,3 +33,6 @@ When Dick asked whether the shipping business was entirely above board, Zulpair 
 - Purchased [[Skyhorn]] for much less than its expected value.
 - Confirmed to Dick that he is one of Waterdeep's Secret, or [[Lords of Waterdeep|Masked]], Lords.
 
+## Session 10
+
+- Employs the [[Skyhorn Lighthouse Keeper|keeper of Skyhorn]], a druid who had been barricaded inside the lighthouse for several days.

@@ -102,6 +102,10 @@ tags:
 
 - Traveled with the party to [[Skyhorn]] and helped fight the water elemental that attacked the hired ship.
 
+### Session 10
+
+- Followed [[Joe Bauers]] through [[Skyhorn]]'s front door to fight the eelfolk.
+
 ## Mechanical Snapshot
 
 Level 2 snapshot imported from [[Raw Notes/fvtt-Actor-lilith-d-gluv-AagCs132im3XAtKC.json]] on 2026-10-03. Updated level 5 mechanics have not yet been provided.

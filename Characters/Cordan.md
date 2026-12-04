@@ -143,6 +143,13 @@ tags:
 - Spotted the active lighthouse and its unsecured, wind-blown door with [[Mr. T (Tathlynd)]].
 - Helped fight the water elemental that attacked the ship.
 
+### Session 10
+
+- Flew to the top of [[Skyhorn]] with [[Dick Mixon]] on Mr. T's [[Flying Broom]], then used Fey Step (Spring) to teleport Dick through a window.
+- Grew suspicious of the [[Skyhorn Lighthouse Keeper|lighthouse keeper]] and asked him in Druidic what he was hiding, learning of a prisoner restrained beneath a hidden trapdoor.
+- Sent [[Mr. T (Tathlynd)]]'s [[Flying Broom]] down to him so he could fly up and join the attack from the top of the lighthouse.
+- Fought the eelfolk occupying the lighthouse.
+
 ## Mechanical Snapshot
 
 Level 2 snapshot imported from [[Raw Notes/fvtt-Actor-cordan-TTh10qFaWMjXwWVu.json]] on 2026-10-03. Updated level 5 mechanics have not yet been provided.

@@ -126,6 +126,10 @@ tags:
 - Asked Saeth about [[Fuski and Springmaul]] and was directed to an unnamed supervisor.
 - Helped the party investigate the guards and traveled to [[Skyhorn]].
 
+### Session 10
+
+- Kicked in [[Skyhorn]]'s front door and led [[Lilith D Gluv]] and [[Twizzle]] into the fight with the eelfolk.
+
 ## Mechanical Snapshot
 
 Level 2 snapshot imported from [[Raw Notes/fvtt-Actor-joe-bauers-OmHUuZQJ3NA9LULM.json]] on 2026-10-03. Updated level 5 class distribution and mechanics have not yet been provided.

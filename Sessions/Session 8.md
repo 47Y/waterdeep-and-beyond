@@ -16,7 +16,7 @@ The session opened at the [[Palace of Waterdeep]] with [[Dick's Investiture as O
 
 In his speech, Dick promised to turn [[Waterdeep]] into a major center of commerce and trade whose prosperity would benefit the entire population. He acknowledged that he was new to the role and invited the concealed Lords, the party, and then the other attendees to approach him.
 
-Various lords and ladies presented Dick with gifts that remain undescribed. Dick then called his five companions forward and gave each of them one [[Earring of Message]] and two [[Clockwork Amulet|Clockwork Amulets]]. [[Cordan]] also received a [[Survival Mantle]]. Joe received an additional gift, but its name was not included in the clarification. Dick then opened the audience to the remaining guests.
+Various lords and ladies presented Dick with gifts that remain undescribed. Dick then called his five companions forward and gave each of them one [[Earring of Message]] and two [[Clockwork Amulet|Clockwork Amulets]]. [[Cordan]] also received a [[Survival Mantle]], and [[Mr. T (Tathlynd)]] received a [[Flying Broom]] (clarified by the user on 2026-12-04). Joe received an additional gift, but its name was not included in the clarification. Dick then opened the audience to the remaining guests.
 
 ## Parade to The Black Key
 
