@@ -2,13 +2,13 @@
 type: meta
 created: 2026-10-03
 tags:
-  - codex
+  - Claude
   - campaign-notes
 ---
 
-# Codex Note Steward
+# Claude Note Steward
 
-This note defines how Codex should help maintain this Obsidian vault for the Waterdeep and Beyond D&D campaign.
+This note defines how Claude should help maintain this Obsidian vault for the Waterdeep and Beyond D&D campaign.
 
 ## Primary Duties
 
