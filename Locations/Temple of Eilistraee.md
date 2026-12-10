@@ -1,16 +1,15 @@
 ---
 type: location
-status: visited
-source: Raw Notes/Session 7.md
+source:
+  - Raw Notes/Session 7.md
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - location
-  - temple
-  - waterdeep
 ---
 
 # Temple of Eilistraee
 
-[[Mr. T (Tathlynd)]] appealed to [[Eilistraee]] here for protection of the [[Cassalanter Children|Cassalanter twins]]. The twins were enrolled in the church, and Eilistraee ultimately saved their souls from [[Asmodeus]] during [[Founders' Day]].
+Where [[Mr. T (Tathlynd)]] appealed to [[Eilistraee]] for the Cassalanter twins in [[Session 7]]. The twins were enrolled in the church, and on [[Founders' Day]] the party carried them here, where Eilistraee saved their souls from [[Asmodeus]] (see [[Saving the Cassalanter Twins]]).
 
-The temple's exact location and the high priestess's name are unknown.
-
+- Dick warned its high priestess by Sending before they arrived.
+- Location and the high priestess's name: Unknown.

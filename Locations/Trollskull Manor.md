@@ -1,6 +1,7 @@
 ---
 type: location
-status: acquired
+aliases:
+  - Trollskull Tavern
 source:
   - Raw Notes/Session 1.md
   - Raw Notes/Session 2.md
@@ -8,36 +9,19 @@ source:
   - Raw Notes/Session 7.md
 tags:
   - location
-  - waterdeep
-  - party-property
 ---
 
 # Trollskull Manor
 
-[[Volothamp Geddarm|Volo]] offered the manor's deed to the party as payment for rescuing [[Floon Blagmaar]] during [[Session 1]]. After negotiation and a tour, the party accepted, and Volo agreed to pay the deed transfer fee.
+Property given to the party by [[Volothamp Geddarm|Volo]] for finding Floon; being turned into a tavern. Deed transferred with Dick (Volo paid the 25 gp fee).
 
-[[Twizzle]] used Divine Sense and discovered a [[Spectral Bartender|spectral bartender]] in the manor.
+- Haunted by a spectral bartender (poltergeist) found by Twizzle's Divine Sense; Volo is studying it for his book.
+- Renovation: estimated 1,000 gp + 250 gp guild fees; Dick talked the guilds down to 1,000 gp total thanks to Cordan's work. Cordan was invited to the Masons' and Carpenters' guilds.
+- Dick began marketing a grand opening; [[Snobeedle Cider]] planned for the bar.
+- [[Steam and Steel]] is nearby.
+- The [[Fireball at Trollskull Manor]] happened outside during the guild meeting.
+- [[Gwendolan]] was invited to the grand opening ([[Session 7]]).
 
-## Session 2
-
-- The party collected the deed from the magistrate's office with [[Volothamp Geddarm|Volo]], who paid the 25 gp transfer fee.
-- Volo received permission to study the poltergeist in exchange for crediting the party in his book and providing an advance copy.
-- Full renovation costs were established as 1,000 gp plus 250 gp in guild fees.
-- [[Cordan]] used mason's and carpenter's tools to shorten the renovation work.
-- [[Dick Mixon]] began marketing the planned grand opening.
-- Dick plans to negotiate exclusive rights to sell [[Snobeedle Cider]].
-
-## Session 3
-
-- [[Dick Mixon]] negotiated the renovation cost down to 1,000 gp total because of [[Cordan]]'s assistance.
-- A [[Fireball at Trollskull Manor|Fireball spell exploded outside]] as the guild meeting ended.
-- [[Dalakhar]] had been coming to the manor to entrust the [[Stone of Golorr]] to the party.
-
-## Related Public Reference
-
-- [[Waterdeep Guilds and Business]]
-- [[Waterdeep Money and Taxes]]
-
-## Session 7
-
-After completing [[Recover Gwendolan's Campestri]], the party invited [[Gwendolan]] and her Campestri choir to the planned grand opening.
+## Open Questions
+- Has the tavern opened? Its name?
+- Who owns it on paper (deed was transferred with Dick)?

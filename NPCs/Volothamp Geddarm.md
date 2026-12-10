@@ -1,10 +1,9 @@
 ---
 type: npc
-status: known
+status: alive
 aliases:
   - Volo
 source:
-  - Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion.md
   - Raw Notes/Session 1.md
   - Raw Notes/Session 2.md
 tags:
@@ -13,25 +12,12 @@ tags:
 
 # Volothamp Geddarm
 
-Known to the party as Volo.
+Famous author, usually called Volo. Gave the party its first job.
 
-## Session 1
+## Campaign
+- Approached the party at [[The Yawning Portal]] after [[Dick Mixon]] gathered them to help him; asked them to find his friend Floon ([[Find Floon]]).
+- Gave the deed to [[Trollskull Manor]] as payment and paid the 25 gp transfer fee ([[Session 2]]).
+- Is writing an upcoming book. Asked to study the manor's poltergeist; agreed to credit the party in the book and give them an advance copy.
 
-- Hired the party to find [[Floon Blagmaar]].
-- Offered the deed to [[Trollskull Manor]] after Floon was rescued.
-- Agreed to pay the deed transfer fee after negotiating with [[Dick Mixon]].
-
-## Session 2
-
-- Accompanied the party to collect the deed and paid the 25 gp transfer fee.
-- Discussed his upcoming book over drinks at [[The Yawning Portal]].
-- Received permission to study the [[Spectral Bartender|poltergeist]] in [[Trollskull Manor]].
-- Agreed to credit the party in the book and provide an advance copy.
-
-## Public Knowledge — Volo's Enchiridion
-
-Source: [[Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion|Volo's Waterdeep Enchiridion]] (especially “Chapter 9: Volo's Waterdeep Enchiridion”; related sections where noted).
-
-- Author of *Volo's Waterdeep Enchiridion*, a visitor's guide to [[Waterdeep]] covering its history, laws, wards, landmarks, customs, and celebrations.
-- In the introduction, he promotes a planned updated edition of his out-of-print *Volo's Guide to Waterdeep*.
-- His opinions, anecdotes, and reported rumors are his published account, rather than events witnessed by the party.
+## Public Background
+- Author of the chapbook [[Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion|Volo's Waterdeep Enchiridion]] and the earlier *Volo's Guide to Waterdeep*, now out of print; says a new edition is coming. ([[Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion|Volo's Waterdeep Enchiridion]])

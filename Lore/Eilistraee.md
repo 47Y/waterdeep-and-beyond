@@ -1,15 +1,21 @@
 ---
-type: lore
-status: known
-source: Raw Notes/Session 7.md
+type: deity
+aliases:
+  - The Dark Maiden
+source:
+  - Raw Notes/Session 7.md
+  - Raw Notes/fvtt-Actor-mr.-t-(tathlynd)-Ff5BDv9WOp0oULeE.json
+  - https://en.wikipedia.org/wiki/Eilistraee
 tags:
-  - lore
   - deity
 ---
 
 # Eilistraee
 
-Eilistraee is [[Mr. T (Tathlynd)]]'s deity. During [[Session 7]], Tathlynd sought her protection for [[Elzerina Cassalanter]] and [[Terenzio Cassalanter]]. Her message, understood through [[Dick Mixon]]'s Comprehend Languages spell, was: “I will try to take these souls.”
+[[Mr. T (Tathlynd)]]'s goddess.
 
-On [[Founders' Day]], Eilistraee prevailed in a perceived divine struggle over the twins and saved their souls from [[Asmodeus]].
+## Campaign
+- Answered Mr. T: "i will try to take these souls." Won the Cassalanter twins' souls ([[Saving the Cassalanter Twins]]). The twins are enrolled in her church.
 
+## Background (web lookup)
+- The Dark Maiden: goddess of song, dance, swordwork, hunting, moonlight and beauty; chaotic good; worshiped by good-aligned drow; daughter and rival of Lolth.

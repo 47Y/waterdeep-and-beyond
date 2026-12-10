@@ -1,21 +1,13 @@
 ---
 type: location
-status: visited
-source: Raw Notes/Session 5.md
+source:
+  - Raw Notes/Session 5.md
 tags:
   - location
-  - waterdeep
-  - cassalanter
 ---
 
 # Abandoned Windmill
 
-An old windmill in a run-down part of Waterdeep's southern ward. It predates much of the surrounding city and was occupied by squatters whom the City Guard periodically removed.
+Windmill in the [[Southern Ward]], older than the city around it, in a broken-down area. Squatters live there and the guard periodically flushes them out. Cassalanter cultists "hold their own ceremonies there."
 
-## Session 5
-
-- Cassalanter cultists used it as a temporary base and brought the [[Stone of Golorr]] there.
-- The party recovered the Stone and captured [[Arn Xalrondar]] and [[Seffia Naelryke]].
-- Three spined devils responded to the fighting and were killed by the party.
-- One devil corpse was left for investigators; [[Cordan]] and [[Lilith D Gluv]] carried away the other two.
-
+- [[Session 5]]: fight with two cultists and three [[Spined Devil|spined devils]]; the stone was recovered.

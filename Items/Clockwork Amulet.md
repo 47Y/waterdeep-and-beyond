@@ -1,16 +1,16 @@
 ---
 type: item
-status: party gifts
-source: Raw Notes/Session 8.md
-source_note: Investiture gifts clarified by the user on 2026-11-08.
+source:
+  - Codex folder (prior vault notes, including earlier user clarifications)
+  - 2014.5e.tools (Xanathar's Guide to Everything)
 tags:
   - item
-  - magic-item
 ---
 
 # Clockwork Amulet
 
-During [[Dick's Investiture as Open Lord]], [[Dick Mixon]] gave two Clockwork Amulets to each of his five companions: [[Cordan]], [[Joe Bauers]], [[Lilith D Gluv]], [[Mr. T (Tathlynd)]], and [[Twizzle]].
+Gift from [[Dick Mixon]] at [[Dick's Investiture as Open Lord|his investiture]] ([[Session 8]]): two each to [[Cordan]], [[Joe Bauers]], [[Lilith D Gluv]], [[Mr. T (Tathlynd)]] and [[Twizzle]].
 
-Their exact mechanics were not provided.
-
+## Mechanics (Xanathar's Guide to Everything, via 5e.tools)
+- Wondrous item, common. A copper amulet of tiny gears powered by Mechanus; faint ticking can be heard.
+- While wearing it, when you make an attack roll you can skip the d20 and treat the roll as a 10. Once per dawn.

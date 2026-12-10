@@ -1,13 +1,19 @@
 ---
 type: location
-status: visited
-source: Raw Notes/Session 5.md
+source:
+  - Volo's Waterdeep Enchiridion
+  - Raw Notes/Session 5.md
 tags:
   - location
-  - waterdeep
 ---
 
 # City of the Dead
 
-The City of the Dead contains Waterdeep's noble mausoleums, including the [[Cassalanter Mausoleum]]. The party followed a Cassalanter carriage here during [[Session 5]].
+Waterdeep's great cemetery-park.
 
+## Campaign
+- The [[Cassalanter Mausoleum]] is among the noble mausoleums here ([[Session 5]]).
+
+## Public Background ([[Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion|Volo's Waterdeep Enchiridion]])
+- A park of hills, flower beds, sculptures and mausoleums rather than graves; major mausoleums connect to extradimensional spaces where the dead are interred.
+- The Warriors' Monument fountain; driftglobes float here at night. Waterdavians picnic here.

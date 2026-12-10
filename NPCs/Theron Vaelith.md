@@ -1,26 +1,16 @@
 ---
 type: npc
-status: alive
-source: Raw Notes/Cordan Backstory.md
+source:
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - npc
-  - feywild
 ---
 
 # Theron Vaelith
 
-Theron Vaelith is [[Cordan]]'s father.
+[[Cordan]]'s father.
 
-## Details
-
-- Astronomer and druid associated with [[Astraelith]]'s Starbloom observatory.
-- Patient, knowledgeable, and comfortable discussing celestial phenomena.
-- Helped teach Cordan to distinguish meaningful patterns from coincidence.
-- Still lives in [[Astraelith]].
-- Proud of Cordan's curiosity, but may not fully understand where that curiosity has taken him.
-
-## Family
-
-- Partner: [[Maelira Vaelith]].
-- Children: [[Cordan]], [[Seris Vaelith]].
-
+- Astronomer and druid at the Starbloom observatory in [[Astraelith]], where he still lives.
+- Patient and knowledgeable about celestial phenomena; taught Cordan to tell meaningful patterns from coincidence.
+- Proud of Cordan's curiosity, though he may not fully understand where it has taken him.
+- Partner: [[Maelira Vaelith]]. Children: Cordan, [[Seris Vaelith]].

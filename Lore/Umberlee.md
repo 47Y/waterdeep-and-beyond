@@ -1,22 +1,20 @@
 ---
-type: lore
-status: known
+type: deity
+aliases:
+  - The Sea Bitch
+  - Bitch Queen
 source:
   - Raw Notes/Session 9.md
-  - D&D 5e 2014 Basic Rules
+  - Volo's Waterdeep Enchiridion
+  - https://bg3.wiki/wiki/Umberlee
 tags:
-  - lore
   - deity
-  - public-knowledge
 ---
 
 # Umberlee
 
-Umberlee is the goddess of the sea. The official D&D 5e Basic Rules list her as chaotic evil, associate her clerics with the Tempest domain, and show her symbol as a wave curling left and right.
+Sea goddess worshiped by [[Lord Zulpair]]'s family, mostly for ancestral reasons. The notes call her "The Sea Bitch."
 
-During [[Session 9]], [[Lord Zulpair]] said his family worships Umberlee—called “the Sea Bitch” in the session notes—primarily for ancestral reasons. This does not by itself establish a connection between the family's worship and the Dawnveil murders or [[Skyhorn]].
-
-## Public Reference
-
-[D&D 5e 2014 Basic Rules — Gods of the Multiverse](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/appendix-b-gods-of-the-multiverse)
-
+## Background
+- Titles: the Bitch Queen, Queen of the Depths, Wavemother. Cruel and capricious; seafarers make offerings, though worship doesn't guarantee safety. (web lookup)
+- Waterdeep temple: the Queenspire, on the beach by the east entrance to the Great Harbor. During Fleetswake, competition winners give their prizes to her priests, and offerings are dumped into the harbor at "Umberlee's Cache," guarded by merfolk. ([[Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion|Volo's Waterdeep Enchiridion]])

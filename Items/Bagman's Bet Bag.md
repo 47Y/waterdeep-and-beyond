@@ -1,23 +1,25 @@
 ---
 type: item
-status: kept-at-black-key
-source: Raw Notes/Session 8.md
-source_note: Storage and access clarified by the user on 2026-11-08.
+source:
+  - Raw Notes/Session 8.md
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - item
-  - feywild
-  - tymora
 ---
 
 # Bagman's Bet Bag
 
-The Bagman's Bet Bag is a customized Bag of Holding blessed by [[Tymora]] and used for [[Bagman's Bet]]. Rather than allowing a user to choose a stored item, it produces a random item each time someone reaches inside.
+A customized Bag of Holding blessed by [[Tymora]], used by [[Cordan]] to run [[Bagman's Bet]]. Instead of letting the user choose, it produces a random stored item each time someone reaches in.
 
-The bag is stocked with one hundred items in a fixed rarity and danger distribution. An owner who does not want an item physically handled may substitute a slip of paper representing it.
+- Holds one hundred items in a fixed rarity and danger distribution (see [[Bagman's Bet]]).
+- An owner who does not want an item handled can put in a slip of paper representing it.
+- Kept with [[The Black Key]]'s business materials; the party does not have ready access to it outside the game.
+- [[Laeral's Cubic Gate]] remained Laeral's property rather than joining the collection.
 
-The bag and its items are kept with [[The Black Key]]'s business materials. The party does not have ready access to them outside [[Bagman's Bet]]. [[Laeral's Cubic Gate]] remained Lady Silverhand's property rather than becoming part of the venue's collection.
+## Contents (d100)
 
----
+Each entry has the short story attached to the item.
+
 |d100|Item|Category|Brief Story|
 |---|---|---|---|
 |01|Cobbler's Tools|Mundane|A cobbler repaired returning soldiers' boots for free; they repaid him with yearly copper tributes.|

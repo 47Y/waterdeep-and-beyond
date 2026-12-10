@@ -1,15 +1,12 @@
 ---
 type: item
-status: owned
-source: Raw Notes/Session 3.md
+source:
+  - Raw Notes/Session 3.md
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - item
-  - magic-item
 ---
 
 # Dick's Magical Jacket
 
-[[Dick Mixon]] owns a magical jacket described as a modified version of a Handy Haversack.
-
-After the [[Fireball at Trollskull Manor]], he secretly placed the recovered [[Necklace of Fireballs]] inside it before later surrendering the necklace to the authorities.
-
+[[Dick Mixon]]'s jacket, a modified Handy Haversack. After the [[Fireball at Trollskull Manor]] he hid the [[Necklace of Fireballs]] in it before showing the party, and later surrendered the necklace.

@@ -1,21 +1,16 @@
 ---
 type: location
-status: visited
 source:
   - Raw Notes/Session 2.md
-  - Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion.md
+  - Raw Notes/Session 7.md
+  - Volo's Waterdeep Enchiridion
 tags:
   - location
-  - waterdeep
 ---
 
 # Blackstaff Tower
 
-Blackstaff Tower is in Waterdeep's Castle Ward and is associated with [[Vajra Safahr]]. The party visited after Vajra mentally summoned [[Joe Bauers]] during [[Session 2]].
+Tower of the Blackstaff, [[Vajra Safahr]], in the [[Castle Ward]].
 
-## Public Knowledge — Volo's Enchiridion
-
-Source: [[Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion|Volo's Waterdeep Enchiridion]] (especially “Castle Ward”; related sections where noted).
-
-- Volo describes the Castle Ward landmark as a squat black tower.
-- He reports that staring at it can provoke unease and the impression of being watched; this is his description, not a recorded party experience.
+- The party was recruited into the [[Gray Hands]] here ([[Session 2]]) and sought help for the Cassalanter children ([[Session 7]]).
+- Per Volo, staring at it too long gives a queasy feeling of being watched. ([[Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion|Volo's Waterdeep Enchiridion]])

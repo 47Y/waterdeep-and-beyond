@@ -1,17 +1,14 @@
 ---
 type: item
-status: bagmans-bet-draw
-source: Raw Notes/Session 8.md
-source_note: Draw result clarified by the user on 2026-11-08.
+source:
+  - Raw Notes/Session 8.md
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - item
-  - magic-item
-  - bagmans-bet
 ---
 
 # Alchemy Jug
 
-[[Joe Bauers]] drew an Alchemy Jug during [[Bagman's Bet]]. It remained with [[The Black Key]] afterward.
+[[Joe Bauers]] drew an Alchemy Jug during [[Bagman's Bet]] in [[Session 8]]. It stayed with [[The Black Key]] afterward (see [[Bagman's Bet Bag]]).
 
-Its exact mechanics were not recorded.
-
+- Story told about it: To be added.

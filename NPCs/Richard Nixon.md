@@ -1,13 +1,12 @@
 ---
 type: npc
-status: known
-source: Raw Notes/Session 5.md
+source:
+  - Raw Notes/Session 5.md
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - npc
-  - attorney
 ---
 
 # Richard Nixon
 
-Richard Nixon is an elderly elf, an attorney, and a friend of [[Dick Mixon]]. Dick used Disguise Self to impersonate him while gaining access to [[Lilith D Gluv]] at the courthouse during [[Session 5]].
-
+An elderly elf attorney and friend of [[Dick Mixon]]. Dick used Disguise Self to look like him to reach [[Lilith D Gluv]] at the courthouse in [[Session 5]].

@@ -1,30 +1,22 @@
 ---
 type: location
-status: known
-created: 2026-10-12
 source:
-  - Raw Notes/Session 8.md
   - Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion.md
+  - Codex folder (prior vault notes, including earlier user clarifications)
+aliases:
+  - Piergeiron's Palace
 tags:
   - location
-  - waterdeep
-  - public-knowledge
 ---
 
 # Palace of Waterdeep
 
-The seat of [[Waterdeep]]'s government in Castle Ward, also called **Piergeiron's Palace**.
+Seat of the city's government in the [[Castle Ward]].
 
-- The [[Lords of Waterdeep]] hold audiences here, and its halls host officials, guildmasters, nobles, and court proceedings.
-- The audience chamber contains Ahghairon's old throne.
-- Copies of the [[Code Legal]] are available in several languages.
-- Palace exchequers exchange currency without a fee, though appointments may require a wait; see [[Waterdeep Money and Taxes]].
-- Castle Waterdeep is a separate defensive stronghold on a spur of [[Mount Waterdeep]].
+## Campaign
+- [[Dick's Investiture as Open Lord]] was held here in [[Session 8]].
 
-## Session 8
-
-[[Dick's Investiture as Open Lord]] was held here. [[Laeral Silverhand]] introduced [[Dick Mixon]] before Waterdeep's assembled nobles, and Dick donned the [[Crown of Silver Tongues]].
-
-## Source
-
-[[Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion|Volo's Waterdeep Enchiridion]] — Castle Ward; The Code Legal; Coinage. Public background, not a record of a party visit.
+## Public Knowledge (Volo's Enchiridion)
+- Also called Piergeiron's Palace. The [[Lords of Waterdeep]] hold audiences here; officials, guildmasters, nobles and court proceedings fill its halls.
+- Holds copies of the Code Legal in several languages, and its exchequers change currency without a fee (appointments may take a day or more).
+- [[Castle Waterdeep]] is a separate fortress.

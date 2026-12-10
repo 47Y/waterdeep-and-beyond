@@ -1,16 +1,17 @@
 ---
 type: item
-status: held-by-cordan
-source: Raw Notes/Session 8.md
-source_note: Investiture gift clarified by the user on 2026-11-08.
+source:
+  - Codex folder (prior vault notes, including earlier user clarifications)
+  - 2014.5e.tools (Volo's Guide to Monsters)
 tags:
   - item
-  - magic-item
 ---
 
 # Survival Mantle
 
-[[Dick Mixon]] gave the Survival Mantle to [[Cordan]] during [[Dick's Investiture as Open Lord]].
+Personal gift from [[Dick Mixon]] to [[Cordan]] at [[Dick's Investiture as Open Lord|the investiture]] ([[Session 8]]).
 
-Its exact mechanics were not provided.
-
+## Mechanics (Volo's Guide to Monsters p. 81, via 5e.tools)
+- Medium armor: AC 15 + Dex modifier (max +2). Disadvantage on Stealth. 40 lb. Takes as long as half plate to don or doff. Can't be worn with other armor.
+- The wearer can breathe normally in any environment, including a vacuum.
+- Advantage on saves against harmful gases (e.g. *cloudkill*, *stinking cloud*, inhaled poisons, some breath weapons).

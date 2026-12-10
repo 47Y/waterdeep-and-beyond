@@ -1,17 +1,20 @@
 ---
 type: npc
-status: known
+status: alive
 aliases:
   - Lady Gralhund
-source: Raw Notes/Session 4.md
+source:
+  - Raw Notes/Session 4.md
 tags:
   - npc
-  - noble
 ---
 
 # Yalah Gralhund
 
-Yalah Gralhund is the lady of [[Gralhund Villa]].
+Lady of [[Gralhund Villa]]. Name confirmed by the user.
 
-During [[Session 4]], she told [[Dick Mixon]] that the [[Stone of Golorr]] had already been sent to its next owners, the Cassalanters.
+- Spoke with Dick after the party helped her house guards kill Zhentarim thugs ([[Session 4]]).
+- Told him the stone had already been sent to the Cassalanters.
 
+## Open Questions
+- Her relationship with the Zhentarim.

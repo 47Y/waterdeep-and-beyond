@@ -1,6 +1,5 @@
 ---
 type: faction
-status: hostile
 source:
   - Raw Notes/Session 1.md
   - Raw Notes/Session 3.md
@@ -12,14 +11,10 @@ tags:
 
 # Zhentarim
 
-The party has repeatedly encountered members and locations associated with the Zhentarim.
+Criminal organization active in Waterdeep. Members bear tattoos.
 
-## Known Activity
-
-- Used the [[Zhentarim Warehouse]] on Candle Lane.
-- [[Dalakhar]] suspected the Zhentarim were responsible for killing him during the [[Fireball at Trollskull Manor]].
-- Dead sellswords said the [[Stone of Golorr]] was to be delivered to [[Gralhund Villa]].
-- The identified sellswords were [[Bashekk Ortallis]], [[Wern Malkrave]], and [[Urstul Floxin]].
-- Bashekk named [[Darkhold Castle]] as their main hideout, while Wern said it was in the sewers.
-- Zhentarim attackers fought the house guards at [[Gralhund Villa]]. The party helped the guards kill the attackers.
-- Recent bank robberies were blamed on the Zhentarim, but [[Yagra]] testified under Zone of Truth that the organization was not responsible and that someone was using its name.
+- Ran the [[Zhentarim Warehouse]] ([[Session 1]]).
+- Sellswords died in the [[Fireball at Trollskull Manor]]; they were taking the stone to [[Gralhund Villa]]. One named "Darkhold Castle" as the main hideout; the other said the sewers.
+- Thugs fought the Gralhund guards ([[Session 4]]).
+- Blamed for a string of bank robberies; [[Yagra Stonefist|Yagra]] testified they're not responsible ([[Investigate the Bank Robberies]]).
+- Known members: [[Yagra Stonefist|Yagra]] (middle-ranking), [[Urstul Floxin]], Bashekk Ortallis and Wern Malkrave (dead).

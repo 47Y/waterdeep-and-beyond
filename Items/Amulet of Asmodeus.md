@@ -1,16 +1,14 @@
 ---
 type: item
-status: held-by-dick
-source: Raw Notes/Session 6.md
+source:
+  - Raw Notes/Session 6.md
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - item
-  - asmodeus
-  - unresolved
 ---
 
 # Amulet of Asmodeus
 
-[[Wentworth]] obtained this amulet overnight at [[Dick Mixon]]'s request. It was created in the same or a similar style as the Cassalanter amulets but was not taken from [[Cassalanter Villa]].
+Obtained overnight by [[Wentworth]] at [[Dick Mixon]]'s request, in the same or a similar style to the Cassalanter cult's amulets; it did not come from [[Cassalanter Villa]].
 
-Dick displayed it while deceiving [[Victoro Cassalanter]] into confessing during [[Session 6]].
-
+Dick wore it while posing as a favored servant of [[Asmodeus]] to draw [[Victoro Cassalanter]]'s confession in [[Session 6]].

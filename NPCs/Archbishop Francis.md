@@ -1,15 +1,14 @@
 ---
 type: npc
-status: known
-source: Raw Notes/Session 7.md
+source:
+  - Raw Notes/Session 7.md
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - npc
-  - waukeen
 ---
 
 # Archbishop Francis
 
-Archbishop Francis is associated with [[Waukeen]]. [[Dick Mixon]] approached him while seeking divine help for the [[Cassalanter Children|Cassalanter twins]]. Francis relayed that Waukeen had no interest because money was not involved and had little power in the situation. Dick then spoke with him about money.
+Associated with [[Waukeen]]. In [[Session 7]] [[Dick Mixon]] asked him for Waukeen's help protecting the Cassalanter twins; Francis relayed that Waukeen had no interest since no money was involved and had little power there. Dick then talked money with him.
 
-His name and title are confirmed as Archbishop Francis. His exact institutional position beyond his association with Waukeen has not been recorded.
-
+- Whether this took place at the [[Temple of Waukeen]]: Unknown.

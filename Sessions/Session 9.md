@@ -1,7 +1,6 @@
 ---
 type: session
 session: 9
-status: completed
 source: Raw Notes/Session 9.md
 tags:
   - session
@@ -9,70 +8,33 @@ tags:
 
 # Session 9
 
-## Backfilled Dawnveil Lead
+Previous: [[Session 8]]. Recap: [[Session 9 Recap]]. Next: [[Session 10]].
 
-Information omitted from the previous session established that [[Fuski and Springmaul]], two guards involved in killing members of the [[Dawnveil Family]], had already provided [[Twizzle]] with some information about the attack.
+Carried over from Session 8: [[Fuski and Springmaul]] are guards involved in the killing of the Dawnveil family; Twizzle got information from them.
 
-## Zulpair's Records
+## Zulpair's Visit
 
-Shortly after an early breakfast, [[Lord Zulpair]] arrived at [[Dick's Manor]] with a guard, a butler, and several boxes of business records. He continued to insist that his affairs were legitimate.
+- [[Lord Zulpair]] arrived after an early breakfast with a guard, a butler and boxes of books, maintaining everything is above board. Dick's house wizard (Keen Mind) would copy the books.
+- His family worships [[Umberlee]], mostly for ancestral reasons.
+- On the Dawnveils: "a family of pirates who were taken care of in the harbor"; he was part of it; they came in "under the guise of merchants"; killed during the capture. He agreed to send his investigation papers. Dick called it "a pet project," like reading cheap crime novels.
+- Zulpair left his butler with the books.
 
-During the meeting, Zulpair confirmed to [[Dick Mixon]] that he is one of Waterdeep's Secret, or [[Lords of Waterdeep|Masked]], Lords.
+## Investigation
 
-[[Dick Mixon]] had [[Dick's House Wizard|his house wizard]] help inspect the books. Because the wizard has Keen Mind, the plan was to memorize and reproduce the records after Zulpair's departure. Copying the books was expected to take several days. Zulpair left his butler with the records to retrieve them after Dick finished.
+- Copying took several days. The Dawnveil investigation notes arrived; Twizzle saw the list of her family members killed and said most of it is lies. Lots of circumstantial evidence, nothing concrete.
+- Joe met [[Saeth Cromley]] alone. Joe said Dick in power is good for the city. Cromley suggested Joe retire and work on contract; Joe will retire within the week and turn in his equipment, uniform and horn. Joe was in a poor mood and deflected Cordan's repeated questions.
+- The books show [[Skyhorn]] was bought by Zulpair for much less than it's worth; Twizzle recognized it as a functional lighthouse.
 
-Zulpair said his family worships [[Umberlee]], whom the notes call “the Sea Bitch,” primarily for ancestral reasons.
+## Guard Confessions
 
-Dick questioned Zulpair about the [[Dawnveil Family]]. Zulpair described them as pirates who entered Waterdeep's harbor disguised as merchants and admitted that he had participated in the operation against them. He maintained that the family was killed during an attempted capture and said he did not believe the accusation had been mistaken. At Dick's request, Zulpair agreed to send over the original investigation materials.
+- Joe asked Cromley about Fuski and Springmaul and was sent to their supervisor. Dick disguised himself as the guard captain and interrogated them separately.
+- First guard: told days before by his superior that a merchant family coming in were secretly pirates with stolen goods; then received a letter with money from Lord Zulpair asking him to pick a fight. He needed money (his wife has a gambling addiction). Left the note and money out of his report. The ship's logs checked out; they were merchants, but the "pirates" story covered it up.
+- Second guard: "I'm sorry sir. I betrayed my creed." Same story.
+- About a dozen guards got notes and money; the names match the investigation paperwork. Everyone was killed except the old lady, [[Azura Dawnveil]] (Twizzle's grandmother), last known taken to Lord Zulpair.
+- Dick had both arrested along with the listed guards, and briefed the real guard captain, who will look into it. See [[Attack on the Dawnveil Family]], [[Investigate Lord Zulpair]].
 
-Several days later, the [[Dawnveil Investigation Papers]] arrived. Twizzle found a list of her murdered relatives and said that most of the account was false. The paperwork contained substantial circumstantial claims but no concrete evidence that the Dawnveils were pirates.
+## To Skyhorn
 
-The business records also contained multiple references to [[Skyhorn]], a functional lighthouse that Zulpair had purchased for much less than its expected value.
-
-## Joe's City Watch Retirement
-
-During the first days of the records review, [[Joe Bauers]] privately met his supervisor, [[Saeth Cromley]], without informing the party.
-
-Saeth asked Joe's opinion of Dick as Open Lord. Joe said Dick's position was good for Waterdeep's economy and the city overall. When Saeth asked whether Joe still wanted his City Watch job, Joe said he was unsure but still wanted to help the Watch.
-
-Saeth proposed that Joe retire and instead accept contracts for work when needed. Joe had done little ordinary Watch work in recent months because of [[The Black Key]] and his assignment to Dick's group, so he was not reprimanded. Paperwork was prepared for Joe to retire within the week. He must return all Watch equipment, including his uniform and guard-summoning horn.
-
-Joe was visibly distracted and unhappy afterward. [[Cordan]] questioned him directly and continued asking follow-up questions despite Joe's repeated deflections, then eventually walked away.
-
-## Confessions from Fuski and Springmaul
-
-Joe asked Saeth about Fuski and Springmaul and was directed to another, unnamed supervisor. The party prepared to meet with the guards. Dick disguised himself as the captain of the guard, placed Fuski and Springmaul in separate interrogation rooms, and demanded the full story regardless of their written reports.
-
-Their accounts were substantially the same:
-
-- A superior told the guards that merchant ships entering the harbor secretly belonged to pirates carrying stolen goods.
-- [[Lord Zulpair]] sent money and a note asking guards to provoke a fight.
-- The Dawnveils' cargo logs were legitimate; they were merchants, not pirates.
-- The guards and officials maintained the pirate story to conceal that Waterdeep's guards had murdered a merchant family.
-- About a dozen guards received similar payments and instructions.
-- The named guards on the list matched the names in the Dawnveil investigation paperwork.
-- The guards believed everyone had been killed except [[Azura Dawnveil]], Twizzle's grandmother.
-- Azura was last known to have been taken to Lord Zulpair.
-
-One guard said he accepted the money because his wife had a gambling addiction. The other expressed remorse for betraying his creed and said several other guards had privately admitted receiving similar notes and payments. The notes do not establish which statement belonged to Fuski and which belonged to Springmaul.
-
-Still disguised, Dick left the interrogation rooms and had both guards and the other named participants arrested. He then briefed the actual guard captain, who agreed to investigate further.
-
-## Journey to Skyhorn
-
-The party hired a ship to take them to Skyhorn in search of further evidence and possibly Azura. Before departure, Cordan ritually cast Water Breathing on the party, then also cast it on the ship's crew during the journey.
-
-As the ship approached, Cordan and [[Mr. T (Tathlynd)]] saw that the lighthouse was operating, but its door was repeatedly slamming in the wind. A large wave approached the vessel, followed by a fight with a water elemental. Tathlynd inflicted most of the damage while under Haste from Dick.
-
-After reaching Skyhorn's dock, the ship's captain refused to leave until she had thoroughly inspected the vessel for damage. This gave the party time to investigate the lighthouse.
-
-## Open Questions
-
-- What further evidence will the copied business records reveal?
-- Why was Skyhorn sold to Zulpair for far less than its expected value?
-- Where is Azura Dawnveil now, and what condition is she in?
-- What is inside Skyhorn, and why was its door unsecured while the light remained active?
-- Which confession details came from Fuski and which came from Springmaul?
-- Who were the unnamed supervisor, actual guard captain, Zulpair guard, Zulpair butler, house wizard, ship, and ship captain?
-- How badly was the hired ship damaged by the water elemental?
-
+- The party hired a ship (captain: [[Captain Coppertree]]). Cordan ritually cast Water Breathing on the party and later the crew.
+- Cordan and Mr. T saw the lighthouse lit but its door slamming in the wind. A wave brought a water elemental; Mr. T did most of the damage with Dick's Haste.
+- At the lighthouse dock the captain stayed to inspect the ship for damage, giving the party time to investigate.

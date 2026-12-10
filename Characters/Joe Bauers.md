@@ -1,9 +1,11 @@
 ---
 type: character
 status: player character
-created: 2026-10-03
-source: FoundryVTT actor export
-source_file: Raw Notes/fvtt-Actor-joe-bauers-OmHUuZQJ3NA9LULM.json
+source:
+  - Raw Notes/fvtt-Actor-joe-bauers-OmHUuZQJ3NA9LULM.json
+  - Raw Notes/Session 1.md through Session 10.md
+  - Codex folder (prior vault notes, including earlier user clarifications)
+  - user answer 2026-12-09
 tags:
   - character
   - player-character
@@ -11,234 +13,97 @@ tags:
 
 # Joe Bauers
 
+Human City Watch veteran, member of the [[Party]], and creator of [[The Black Key]].
+
 ## Summary
 
-- Player character.
-- Level 5 Variant Human Fighter / Barbarian.
-- Subclasses listed in export: Cavalier and Path of the Ancestral Guardian.
-- Background: City Watch.
-- Rules: D&D 5e 2014.
-- Current Armor Class: 21.
+- Race: Human (Variant). Classes: Barbarian 4 (Path of the Ancestral Guardian) / Fighter 1. Background: City Watch.
+- Current level: 5.
+- Wears the Half Plate +1 Dick bought in the [[Session 2]] downtime. Current AC: 21 (per prior vault notes; the level 2 export shows 19).
+- Sent to the party by [[Saeth Cromley]] of the [[City Watch]]. Retired from the Watch in [[Session 9]]; to be offered contract jobs instead.
+- Member of the [[Gray Hands]] and the [[Emerald Enclave]] (renown 3).
 
-## Narrative Details
+## Background (from the Foundry export biography)
 
-- Born, raised, and lives in [[Waterdeep]].
-- Age: 34.
-- Gender: Male.
-- Appearance: blue eyes, dark brown hair, white skin, 5'11", 210 lb.
-- Fully retired from City Watch cavalry in Waterdeep. Future Watch work may be performed by contract, but no contract details were discussed.
-- Enlisted at nineteen and served for eleven years.
-- Has a northern heritage through his mother, who came south out of the Spine of the World.
-- Had a partner named [[Ketch]] who died during an incident in the Dock Ward.
-- Joe cannot account for the last two minutes of that incident.
-- Since then, when fighting starts, something old seems to rise out of him.
-- Was required to return his Watch uniform and guard-summoning horn upon retirement.
-- His superiors sometimes second him to matters the Watch would rather not formally own.
-- Personality trait: answers with the shortest true sentence available, then stops talking.
-- Personality trait: puts himself between people and doorways without deciding to.
-- Ideal: Interposition.
-- Bond: Ketch died at his feet in a doorway he was holding, and the report was only four lines long.
-- Flaw: does not step back, even when it would be the correct decision.
-- Flaw: has never tried to account for the missing two minutes.
-
-## Contacts
-
-- [[Saeth Cromley]] of the City Watch sent Joe to meet the party.
+- Born, raised and living in [[Waterdeep]]; City Watch cavalry.
+- Mother came south from the Spine of the World and married a Waterdhavian dockhand. His given name is longer and northern; nobody in the Watch has used it in fifteen years.
+- Enlisted at nineteen; spear-and-shield officer for eleven years.
+- On a night in the [[Dock Ward]] he held a doorway with his partner Ketch. Ketch died at his feet; Joe cannot account for the last two minutes. The incident report is four lines long.
+- Since then, "something old comes up out of him" in a fight, with shapes at its edge that "are not strangers." He has never asked his mother about them.
+- Kept on by superiors and seconded to matters the Watch would rather not formally own.
+- Age 34; 5'11", 210 lb; blue eyes, dark brown hair. Alignment and faith: Unknown (as exported).
+- Ideal: Interposition. "A line is only a line while somebody is standing on it." (Lawful)
+- Bond: Find out who wrote the four-line report on Ketch's death, and why.
+- Flaw: Never steps back. Has never tried to account for the two lost minutes.
+- Traits: Answers with the shortest true sentence; puts himself between people and doorways without deciding to.
 
 ## Campaign Events
 
-### Session 1
-
-- Was sent to meet the party at [[The Yawning Portal]] by [[Saeth Cromley]].
-- Was the only person who did not immediately accept [[Dick Mixon]]'s employment offer.
-- Used his City Watch position to obtain additional information at the site of a bloody clash in the Dock Ward.
-- Helped question the surviving kenku at the [[Zhentarim Warehouse]].
-
-### Session 2
-
-- Received a mental summons from [[Vajra Safahr]] and brought the party to [[Blackstaff Tower]].
-- Joined the [[Gray Hands]].
-- Received climbing gear paid for by [[Dick Mixon]] under their contract.
-- Pretended to choke and slide down [[Mount Waterdeep]], but everyone recognized the performance as fake.
-- Received a heavy crossbow and bolts from [[Cordan]].
-- Received +1 half plate from [[Dick Mixon]] and replaced his scale mail with it.
-- Received 78 gp from the fenced warehouse loot.
-- Joined the [[Emerald Enclave]].
-- Reached level 3.
-- Spent two weeks pit fighting during downtime and earned 200 gp, or 100 gp per week.
-
-### Session 3
-
-- Asked [[Saeth Cromley]] whether fireballs had been used in other attacks around Waterdeep, but Cromley declined to answer because the party was considered suspect by default.
-- Questioned witnesses with [[Lilith D Gluv]], obtaining accounts from [[Fala Legaliir]] and [[Jezrynne Hornraven]].
-- Witnessed the Speak with Dead questioning of [[Dalakhar]], [[Bashekk Ortallis]], and [[Wern Malkrave]].
-
-### Session 4
-
-- Kicked in the wrong door while trying to interrupt fighting at [[Gralhund Villa]].
-- Fought Zhentarim attackers alongside the Gralhund house guards.
-- Went downstairs with [[Lilith D Gluv]] and [[Mr. T (Tathlynd)]] to fight the remaining thugs.
-- Called for help after Lilith was knocked unconscious, prompting [[Cordan]] to heal her.
-- Reached level 4.
-
-### Session 5
-
-- Identified the likely [[Abandoned Windmill]] from Cordan's report about the southern ward.
-- Cleared squatters from the windmill by warning that guards were coming.
-- Opened the cultists' room, beginning the fight in which the party recovered the [[Stone of Golorr]].
-- Helped evacuate the prisoners by carrying a cultist from the upper floor.
-- Used a grappling hook and rope to open the locked door beneath the [[Old Tower]] from a distance.
-- Led the party through parts of the [[Vault of Dragons]] using his ten-foot pole to check for traps.
-- Crossed an unstable bridge that collapsed behind him and secured a rope for the others.
-- Restrained [[Mr. T (Tathlynd)]] after the enchanted fresco enthralled him.
-- Received 20,000 gp as his personal share of the Vault hoard.
-- Reached level 5.
-
-### Session 6
-
-- Told [[Laeral Silverhand]] that his strongest trait was protecting those unable to protect themselves and described balance as essential.
-- Helped kill two [[Grell|grells]] in the Dock Ward.
-- Gained 2 [[Emerald Enclave]] renown, reaching 3, and received a [[Charm of Heroism]].
-- Waited in the hidden scrying room during [[Dick Mixon]]'s meeting with [[Victoro Cassalanter]].
-- Bound Victoro with manacles after his confession.
-
-### Session 7
-
-- Entertained [[Elzerina Cassalanter]] and [[Terenzio Cassalanter]] with hide-and-seek at [[Dick's Manor]].
-- Permanently surrendered his spear during the prayers that helped [[Eilistraee]] save the twins' souls, then obtained a replacement spear.
-- Helped recover all eight missing [[Campestri]] for [[Gwendolan]].
-- During the six-month downtime, established an arena fighting pit and casino with guest rooms as the beginning of an information network.
-
-### Session 8
-
-- Received an [[Earring of Message]], two [[Clockwork Amulet|Clockwork Amulets]], and an additional gift whose name remains incomplete in the clarification.
-- Opened [[The Black Key]], his tavern, casino, arena, and lodging business.
-- Fought [[Twizzle]] in The Black Key's arena and won decisively.
-- Drew an [[Alchemy Jug]] during [[Bagman's Bet]]; it remained with [[The Black Key]].
-
-### Session 9
-
-- Met privately with [[Saeth Cromley]] and said Dick's position as Open Lord was good for Waterdeep's economy and the city overall.
-- Said he was unsure whether he still wanted his Watch job but wanted to continue helping the organization.
-- Fully retired from the City Watch. Future work may be handled through contracts, but the details were not discussed.
-- Was required to return his Watch uniform, guard-summoning horn, and other Watch equipment.
-- Appeared distracted and unhappy afterward but repeatedly deflected [[Cordan]]'s questions.
-- Asked Saeth about [[Fuski and Springmaul]] and was directed to an unnamed supervisor.
-- Helped the party investigate the guards and traveled to [[Skyhorn]].
-
-### Session 10
-
-- Kicked in [[Skyhorn]]'s front door and led [[Lilith D Gluv]] and [[Twizzle]] into the fight with the eelfolk.
+### [[Session 1]]
+- Only party member who did not accept Dick's contract immediately. Used his Watch position for extra information at the Dock Ward clash.
+### [[Session 2]]
+- Received the Blackstaff's telepathic summons; joined the Gray Hands. Faked a fall on [[Mount Waterdeep]] (badly). Joined the Emerald Enclave.
+- Downtime: pit fighting, winning 200 gp.
+### [[Session 3]]
+- Asked Cromley whether fireballs were used elsewhere (no answer). Questioned neighbors with Lilith.
+### [[Session 4]]
+- Kicked in the wrong door at [[Gralhund Villa]]; fought downstairs with Lilith and Mr. T.
+### [[Session 5]]
+- Knew the [[Abandoned Windmill]]; scared off its squatters. Led the way in the [[Vault of Dragons]] with a 10-foot pole; grappled the enthralled Mr. T; crossed the northern bridge.
+### [[Session 6]]
+- Told [[Laeral Silverhand]]: "I always strive to protect those that need protecting." Bound [[Victoro Cassalanter]] in manacles.
+- Downtime plan: arena, casino and guest rooms as the start of an information network (became [[The Black Key]]).
+### [[Session 7]]
+- Entertained the Cassalanter children with hide-and-seek; offered his spear during the ritual.
+### [[Session 8]]
+- Defeated [[Twizzle]] decisively in the arena at The Black Key's opening.
+- Received an [[Earring of Message]] and two [[Clockwork Amulet|Clockwork Amulets]] from Dick at the [[Dick's Investiture as Open Lord|investiture]]. Also received a further personal gift whose name was not recorded.
+- Drew an [[Alchemy Jug]] in [[Bagman's Bet]]; it stayed with The Black Key.
+### [[Session 9]]
+- Met Cromley alone; agreed to retire, turning in his equipment, uniform and horn. In a poor mood afterward and deflected Cordan's questions.
+- Asked Cromley about [[Fuski and Springmaul]].
 
 ## Mechanical Snapshot
 
-Level 2 snapshot imported from [[Raw Notes/fvtt-Actor-joe-bauers-OmHUuZQJ3NA9LULM.json]] on 2026-10-03. Updated level 5 class distribution and mechanics have not yet been provided.
+Source: FoundryVTT export [[Raw Notes/fvtt-Actor-joe-bauers-OmHUuZQJ3NA9LULM.json]]. Level 2 snapshot; level 5 mechanics not yet provided.
 
-- Level: 2.
-- Hit points: 28.
-- Armor Class: 19.
-- Initiative: +2.
+- Level: Fighter 1 / Barbarian 1
+- Hit points: 28
+- Armor Class: 19
+- Initiative: +2
 
-## Ability Scores
-
-| Ability | Score | Modifier | Save |
+| Ability | Score | Mod | Save |
 | --- | ---: | ---: | ---: |
-| Strength | 18 | +4 | +6 |
-| Dexterity | 14 | +2 | +2 |
-| Constitution | 16 | +3 | +5 |
-| Intelligence | 14 | +2 | +2 |
-| Wisdom | 14 | +2 | +2 |
-| Charisma | 16 | +3 | +3 |
+| STR | 18 | +4 | +6 |
+| DEX | 14 | +2 | +2 |
+| CON | 16 | +3 | +5 |
+| INT | 14 | +2 | +2 |
+| WIS | 14 | +2 | +2 |
+| CHA | 16 | +3 | +3 |
 
-## Skill Proficiencies
+### Skills
+- Athletics +6, Insight +4, Intimidation +5, Perception +4, Persuasion +5
 
-- Athletics: +6.
-- Insight: +4.
-- Intimidation: +5.
-- Perception: +4.
-- Persuasion: +5.
+### Languages
+- Common, Dwarvish, Elvish, Goblin
 
-## Languages
+### Features
+- Fighter: Fighting Style (Defense), Second Wind
+- Barbarian: Rage, Unarmored Defense
+- Variant Human: Polearm Master
+- City Watch: Watcher's Eye
 
-- Common.
-- Dwarvish.
-- Elvish.
-- Goblin.
+### Equipment
+- Equipped: Scale Mail, Shield, Spear, 5 Javelins, Handaxe, Manacles
+- Carried: Backpack, Pouch, Crowbar, Hammer, 10 Pitons, 10 Torches, Tinderbox, 10 Rations, Waterskin, Hempen Rope (50 ft), 10-foot Pole, Grappling Hook, Potion of Healing
+- Turned in on retirement (Session 9): Watch uniform, horn to summon help, other Watch equipment
+- Gained in play: heavy crossbow and bolts (from Cordan)
 
-## Class, Race, and Background Features
+### Currency (export)
+- 7 pp, 10 gp, 14 sp, 47 cp
 
-### Fighter
+## Imported Loose Note
 
-- Fighting Style: Defense.
-- Second Wind.
-
-### Barbarian
-
-- Rage.
-- Unarmored Defense.
-
-### Variant Human
-
-- Polearm Master.
-
-### City Watch
-
-- Watcher's Eye.
-
-## Equipment
-
-### Equipped
-
-- Shield.
-- Replacement Spear.
-- 5 Javelins.
-- +1 Half Plate.
-- Handaxe.
-- Manacles.
-
-### Carried
-
-- Backpack.
-- Crowbar.
-- Hammer.
-- 10 Pitons.
-- 10 Torches.
-- Tinderbox.
-- 10 Rations.
-- Waterskin.
-- Hempen Rope, 50 feet.
-- Horn with Which to Summon Help; required to be returned upon retirement.
-- Uniform in the Style of Your Unit and Indicative of Your Rank; required to be returned upon retirement.
-- 10-foot Pole.
-- Grappling Hook.
-- Potion of Healing.
-- Heavy Crossbow and bolts, received from Cordan during [[Session 2]].
-- Scale Mail, replaced by the +1 half plate during Session 2.
-- [[Earring of Message]].
-- 2 [[Clockwork Amulet|Clockwork Amulets]].
-
-## Currency (Foundry Snapshot)
-
-These values predate later campaign transactions. See [[Party#Finances]] for the Session 5 Vault allocation.
-
-- Platinum: 7.
-- Gold: 10.
-- Electrum: 0.
-- Silver: 14.
-- Copper: 47.
-
-## Imported Loose Notes
-
-- [[Floon Blagmaar]].
-- Wavy red hair; [[The Skewered Dragon]]; Dock Ward; search there.
-- 10 dragons.
-- Home: Sea Ward, Blagmar Estate.
-- [[Renaer Neverember]], rich noble, last seen at the 3 Dragon Ante around midnight.
-- Five people followed him out.
-- Frequent house on Candle Lane.
-- Zhentarim looking for the [[Stone of Golorr]] that was stolen.
-- [[Urstul Floxin]] may be involved.
+The export biography also holds early investigation notes, kept as written: Floon's last name; "waves read hair, skeward dragon, dark ward"; 10 dragons; home in the Sea Ward (Blagmar estate); Renaer Neverember last seen leaving at midnight with 5 men following (frequent house on Candle Lane); Zhentarim looking for the "stone of galor"; "Urstole Floxtin (big bad?)". See [[Find Floon]] and [[Urstul Floxin]].
 
 ## Open Questions
-
-- What does "dad dangle" refer to?

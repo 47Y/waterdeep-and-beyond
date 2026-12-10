@@ -1,7 +1,9 @@
 ---
 type: location
-status: known
-source: Raw Notes/Cordan Backstory.md
+source:
+  - Codex folder (prior vault notes, including earlier user clarifications)
+aliases:
+  - City of the Starbloom
 tags:
   - location
   - feywild
@@ -9,24 +11,10 @@ tags:
 
 # Astraelith
 
-Astraelith is a luminous Eladrin city in the Feywild, nestled among the branches of an ancient World Tree.
+A luminous Eladrin city in the [[Feywild]], nestled in the branches of an ancient World Tree; [[Cordan]]'s birthplace and home.
 
-## Details
-
-- Known as the City of the Starbloom.
-- Constellations drift between the rooftops.
-- The night sky changes subtly with the emotions of the city's inhabitants.
-- Its druids study both the stars above and the flowers and plants below.
-- [[Cordan]] was born and raised here.
-
-## Known Residents
-
-- [[Theron Vaelith]].
-- [[Maelira Vaelith]].
-- [[Seris Vaelith]].
-
-## Related
-
-- [[Starroot]].
-- [[Starless Convergence]].
-
+- Called the City of the Starbloom. Constellations drift between its rooftops, and the night sky shifts subtly with its inhabitants' emotions.
+- Its druids study both the stars above and the plants below.
+- Residents: [[Theron Vaelith]], [[Maelira Vaelith]], [[Seris Vaelith]].
+- Nearby: the [[Starroot]].
+- Related: [[Starless Convergence]].

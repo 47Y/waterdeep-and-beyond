@@ -1,25 +1,15 @@
 ---
 type: npc
-status: alive
-source: Raw Notes/Cordan Backstory.md
+source:
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - npc
-  - feywild
 ---
 
 # Elyndra Moonbough
 
-Elyndra Moonbough is a dryad connected to the [[Starroot]].
+A dryad who lives in and guards the [[Starroot]] near [[Astraelith]]. She knew [[Cordan]] before he left for the Material Plane.
 
-## Details
-
-- Inhabits and guards the Starroot near [[Astraelith]].
-- Knew [[Cordan]] before he traveled to the Material Plane.
 - Could not leave the Starroot to confront the fomorian who trapped a fallen star fragment in its roots.
-- Worked with Cordan to guide the star fragment back into the heavens.
-- Gave Cordan the [[Fey Branch]] after the Starroot bloomed.
-
-## Quote
-
-"Carry a piece of the Starroot, and wherever you walk, the heavens will remember the way."
-
+- Worked with Cordan to guide the fragment back into the heavens, then gave him the [[Fey Branch]].
+- "Carry a piece of the Starroot, and wherever you walk, the heavens will remember the way."

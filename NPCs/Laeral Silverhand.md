@@ -1,45 +1,32 @@
 ---
 type: npc
-status: former open lord
+status: alive
+aliases:
+  - Lady Silverhand
 source:
   - Raw Notes/Session 6.md
   - Raw Notes/Session 7.md
   - Raw Notes/Session 8.md
-  - Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion.md
 tags:
   - npc
-  - open-lord
-  - waterdeep
 ---
 
 # Laeral Silverhand
 
-Laeral Silverhand was the Open Lord of Waterdeep through [[Session 6]]. After [[Dick Mixon]] interviewed with the [[Lords of Waterdeep]] and became Open Lord at the end of [[Session 7]], Laeral became an advisor. No other role was disclosed to the players.
+Open Lord of Waterdeep until [[Dick Mixon]] took the role.
 
-## Session 6
+## Campaign
+- [[Session 6]]: received Dick's 250,000 gp, his evidence on the Cassalanters and Yagra's testimony; listened to Victoro's confession and had the Cassalanters arrested.
+- Dick asked if she wanted out of the role; he said he actually wants the job and she doesn't.
+- Shares Cordan's interest in the stars; wondered if star-map crystals could be made for the local sky. Has darkness in her past.
+- Wants to hear more of Mr. T's "rebirth" and Twizzle's experience with guards.
+- Helped with the Cassalanter twins ([[Session 7]]). Introduced Dick at his investiture ([[Session 8]]).
+- Told the story of [[Laeral's Cubic Gate]] at [[Bagman's Bet]] after drinking; Cordan is to give her a description of a [[Hooded Observer at Bagman's Bet|hooded observer]].
 
-- Met the party at [[Castle Waterdeep]].
-- Accepted a 250,000 gp banknote representing the first portion of the 260,000 gp allocated for return from funds embezzled by [[Dagult Neverember]].
-- Heard evidence regarding the Cassalanters' relationship with [[Asmodeus]].
-- Guaranteed [[Yagra]] safe testimony under Zone of Truth.
-- Participated in the hidden observation of [[Dick Mixon]]'s meeting with [[Victoro Cassalanter]].
-- Ordered Victoro and the Cassalanter household detained after his confession.
-- Showed genuine interest in [[Cordan]]'s Feywild star map and the possibility of creating equivalent Material Plane star-map crystals.
+## Her Office (Session 6)
+- Historical documents on Waterdeep and nearby areas; self-help style books on management and her job; tomes on other realms, including the stars and constellations.
+- Personal decor; nature art.
 
-Dick directly told Laeral that he wanted to become the next Open Lord and believed he could perform the role better because he actively wanted it.
-
-## Session 7
-
-- Helped arrange a meeting involving [[Elzerina Cassalanter]], [[Terenzio Cassalanter]], and [[Ammalia Cassalanter]] while the party sought a way to protect the twins.
-- Was described as helping where she could with the effort to save the children.
-- Worked with [[Cordan]] at various points during the six-month downtime to discuss and study the stars.
-- Became an advisor after Dick's appointment as Open Lord; no other role was disclosed to the players.
-
-## Session 8
-
-- Introduced [[Dick Mixon]] before Waterdeep's nobles at [[Dick's Investiture as Open Lord|his formal investiture]].
-- Attended [[The Black Key]]'s grand opening.
-- Participated in [[Bagman's Bet]] and told the story of [[Laeral's Cubic Gate]] when it was drawn.
-- Had been drinking and was not at her best during the game.
-- Was the intended recipient of [[Cordan]]'s written description of a [[Hooded Cubic Gate Observer|hooded observer]] who showed unusual interest in the Cubic Gate.
-
+## Public Background ([[Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion|Volo's Waterdeep Enchiridion]])
+- Helped save the world during the Sundering with Elminster, Khelben Arunsun and others.
+- Formerly the Lady Mage of Waterdeep, married to Khelben "Blackstaff" Arunsun; her rebuke "Doth thy mirror crack?" is still quoted daily.

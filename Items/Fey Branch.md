@@ -1,25 +1,21 @@
 ---
 type: item
-status: carried
-source: Raw Notes/Cordan Backstory.md
+source:
+  - Raw Notes/fvtt-Actor-cordan-TTh10qFaWMjXwWVu.json
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - item
-  - feywild
 ---
 
 # Fey Branch
 
-The Fey Branch is [[Cordan]]'s living staff.
+[[Cordan]]'s living staff (the Foundry export treats it as a quarterstaff).
 
 ## Origin
+- Grew from the [[Starroot]] after Cordan and [[Elyndra Moonbough]] guided a fallen star fragment back into the heavens.
+- Elyndra gave it to him as a reward.
 
-- It came from the [[Starroot]] after Cordan and [[Elyndra Moonbough]] guided a fallen star fragment back into the heavens.
-- Elyndra gave it to Cordan as a reward.
-
-## Details
-
-- Remains alive and connected to the Feywild.
-- Leaves change with Cordan's Eladrin season.
-- On clear nights, its markings rearrange into unfamiliar constellations.
-- Those constellations may reveal omens of events yet to come.
-
+## Properties
+- Still alive and connected to the [[Feywild]].
+- Its leaves change with Cordan's Eladrin season.
+- On clear nights its markings rearrange into unfamiliar constellations, which may show omens of things to come.

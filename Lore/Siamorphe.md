@@ -1,15 +1,11 @@
 ---
-type: lore
-status: known
-source: Raw Notes/Session 4.md
+type: deity
+source:
+  - Raw Notes/Session 4.md
 tags:
-  - lore
   - deity
 ---
 
 # Siamorphe
 
-[[Cordan]] saw a painting of Siamorphe's holy symbol in the cellar of [[Cassalanter Villa]] but did not recognize it at the time. He later drew it for the party, and [[Mr. T (Tathlynd)]], [[Dick Mixon]], and [[Twizzle]] identified it.
-
-The sun portion of the painted symbol operated a secret door.
-
+Her holy symbol hangs in a painting in the [[Cassalanter Villa]] cellar; pressing its sun opens the secret door. Cordan didn't recognize it; Mr. T, Dick and Twizzle did.

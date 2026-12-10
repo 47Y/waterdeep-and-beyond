@@ -1,26 +1,22 @@
 ---
-type: item-group
-status: recovered
-source: Raw Notes/Session 5.md
+type: item
+source:
+  - Raw Notes/Session 5.md
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - item
-  - treasure
-  - vault-of-dragons
 ---
 
 # Vault Side-Room Treasure
 
-Recovered from a secret room in the [[Vault of Dragons]].
+Found in a secret room of the [[Vault of Dragons]] in [[Session 5]]:
 
-- Five copper urns worth 25 gp each.
-- Five tourmalines worth 100 gp each.
-- 200 cp.
-- [[Ring of Warmth]].
-- Ten ordinary gold rings worth 25 gp each.
-- 650 sp.
-- 250 gp.
-- Thirty-three blue quartz gemstones worth 10 gp each.
-- A nine-inch silver statuette of a dwarf priest of Moradin with amethyst eyes, worth 250 gp and weighing 10 pounds.
+- Five copper urns (25 gp each)
+- Five tourmalines (100 gp each)
+- 200 cp, 650 sp, 250 gp
+- [[Ring of Warmth]]
+- Ten plain gold rings (25 gp each)
+- Thirty-three blue quartz gems (10 gp each)
+- A 9-inch silver statuette of a dwarf priest of Moradin with amethyst eyes (250 gp, 10 lb)
 
-The party initially took everything except the urns and copper, then collected those later. The recovered treasure is stored with the remaining Vault assets beneath [[Dick's Manor]].
-
+The party took everything but the urns and copper at first and collected those later. Stored with the remaining Vault assets in the vault beneath [[Mixon Manor]].

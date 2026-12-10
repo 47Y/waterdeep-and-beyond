@@ -1,20 +1,19 @@
 ---
 type: item
-status: unknown
-source: Raw Notes/Session 1.md
+source:
+  - Raw Notes/Session 1.md
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - item
-  - unresolved
 ---
 
 # Unknown Stone and Pedestal
 
-During the fight in the [[Xanathar Hideout]] in [[Session 1]], a mind flayer placed a stone on a pedestal and teleported away.
+In the [[Sewer Hideout]] ([[Session 1]]), a mind flayer placed a stone on a pedestal and teleported away.
 
-After the fight, [[Dick Mixon]] ritually cast Identify on the pedestal and stone. He learned that the two combine to teleport one individual to an unknown destination.
-
-Dick kept the stone. The pedestal remained attached to the floor in the Xanathar Hideout.
+- [[Dick Mixon]] ritually cast Identify: together they teleport one individual to an unknown destination.
+- Dick kept the stone. The pedestal stayed attached to the floor.
+- [[Cordan]] warned him: "Do not let curiosity become the hand that turns the final key."
 
 ## Open Questions
-
-- Where does the combined device teleport its subject?
+- Where does it send its subject?

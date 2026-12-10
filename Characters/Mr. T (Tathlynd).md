@@ -1,9 +1,14 @@
 ---
 type: character
 status: player character
-created: 2026-10-03
-source: FoundryVTT actor export
-source_file: Raw Notes/fvtt-Actor-mr.-t-(tathlynd)-Ff5BDv9WOp0oULeE.json
+source:
+  - Raw Notes/fvtt-Actor-mr.-t-(tathlynd)-Ff5BDv9WOp0oULeE.json
+  - Raw Notes/Session 1.md through Session 10.md
+  - Codex folder (prior vault notes, including earlier user clarifications)
+  - user answer 2026-12-09
+aliases:
+  - Mr. T
+  - Tathlynd
 tags:
   - character
   - player-character
@@ -11,243 +16,104 @@ tags:
 
 # Mr. T (Tathlynd)
 
+Drow ranger who escaped drow society, member of the [[Party]] and the [[Emerald Enclave]].
+
 ## Summary
 
-- Player character.
-- Level 5 Drow Ranger.
-- Subclass listed in export: Gloom Stalker.
-- Background: Haunted One.
-- Rules: D&D 5e 2014.
+- Race: Elf (Drow). Class: Ranger (Gloom Stalker). Background: Haunted One.
+- Current level: 5.
+- Sent to the party by [[Melannor Fellbranch]] of the Emerald Enclave; renown 3.
+- Member of the [[Gray Hands]] (joined after Fellbranch said there was no rule against it).
+- Worships [[Eilistraee]]; led the prayer that saved the Cassalanter twins.
+- Wears a full-face stag mask; slid it up to show his face to Laeral.
 
-## Narrative Details
+## Background (from the Foundry export biography)
 
-- Name: Tathlynd.
-- Age: 175.
-- Alignment: Chaotic Good.
-- Gender: Male.
-- Appearance: dark gray skin, extensive scars from punishments in drow society, lavender mohawk, glowing violet eyes, 6' tall, 145 lb.
-- Faith: [[Eilistraee]].
-- Deserted drow society during his first raid.
-- Was hunted by four members of the raid and nearly killed.
-- Rescued by an ancient dragon named [[Dirlem]], who later brought him to an elven settlement and vouched for him.
-- Earned a place among the settlement's defenders and later trained as a ranger.
-- Helped defend the settlement from a drow raiding party.
-- Eventually began traveling to atone for the atrocities of drow society.
-- Once attempted to poison the matron who led his drow family or clan. The exact organizational term has not been established, and the attempt failed.
-- Joined the [[Emerald Enclave]].
-- When in Waterdeep, often checks in with [[Melannor Fellbranch]].
-- Trait: a worthless gold chain with the symbol of Eilistraee is an emblem of who he is.
-- Ideal: Balance.
-- Bond: has seen great darkness and is committed to being a light against it.
-- Flaw: believes something is after him, appearing in mirrors, dreams, and places where no one could.
+- Prefers not to discuss his early life; focuses on the day he gained his freedom from drow society.
+- Deserted his squad on his first raid; four raiders came to capture him. He killed two before collapsing, and an ancient dragon crushed the other two.
+- Woke bandaged in the cave, cared for by a white-haired gentleman in white robes: the dragon, [[Dirlem]], who spared him because he did not "revel in extinguishing life."
+- Dirlem took him to an elven settlement and vouched for him. He endured hostility, patrolled and hunted for the town.
+- Warned the town of a drow raid by sending stone, killed twenty-three raiders unseen, then fought beside the elven guards. Was offered training and a place with the city's rangers.
+- Served for many years, then passed his position to a young wood elf he trained.
+- Now travels to atone for drow atrocities; joined the Emerald Enclave and checks in with Melannor Fellbranch when in Waterdeep.
+- Appearance: dark gray, heavily scarred skin; lavender mohawk; glowing violet eyes; 6'; 145 lb; male.
+- Alignment: Chaotic Good. Faith: Eilistraee. Age: 175 (exported as "!75").
+- Trait: a worthless gold chain bearing the symbol of Eilistraee.
+- Ideal: Balance; counter the deeds of someone for whom he feels responsible.
+- Bond: "I've seen great darkness, and I'm committed to being a light against it."
+- Flaw: Convinced something is after him, appearing in mirrors, dreams and impossible places.
 
 ## Campaign Events
 
-### Session 1
+### [[Session 2]]
+- Deferred the Gray Hands invitation to consult his faction. Took 2 exhaustion climbing [[Mount Waterdeep]]; [[Hlam]] said he was welcome back.
+- A talking cat summoned him to [[Phaulkonmere]] for the [[Scarecrow Attacks]].
+- Downtime: bought books (including *Demonology: Inccubi and Succubi*) and tea, including [[Sunbeam Tea]], and visited Hlam; foraged 100 gp of herbs and spices.
+### [[Session 3]]
+- Wrote to Fellbranch asking about [[Gralhund Villa]]; the reply had nothing of note.
+### [[Session 5]]
+- Read the Dwarvish inscription in the [[Vault of Dragons]]; was enthralled by the fresco and fought the party until it was destroyed.
+- Spoke the secret in Dwarvish that opened the trapdoor: "It was me, I was the one who attempted to poison the matron."
+### [[Session 6]]
+- Told [[Laeral Silverhand]] about his "rebirth"; will discuss the above-ground parts some day.
+- Delivered a [[Grell]] to the Emerald Enclave; asked Fellbranch about [[Asmodeus]].
+- Downtime plan: equipment upgrades; hunting and gathering.
+### [[Session 7]]
+- Bought a silver sword, moon lilies, incense and candles; asked Eilistraee for help with the twins, and she agreed to try. Visited Hlam with tea and books.
+### [[Session 8]]
+- Received an [[Earring of Message]] and two [[Clockwork Amulet|Clockwork Amulets]] from Dick at the [[Dick's Investiture as Open Lord|investiture]]. Also received a [[Flying Broom]] from Dick.
+- The only party member who did not take part in [[Bagman's Bet]].
 
-- Was sent by [[Melannor Fellbranch]] to meet the party at [[The Yawning Portal]].
-- Helped question the surviving kenku at the [[Zhentarim Warehouse]].
-
-### Session 2
-
-- Wanted to consult the [[Emerald Enclave]] before joining the [[Gray Hands]].
-- Gained two levels of exhaustion while climbing [[Mount Waterdeep]].
-- Helped persuade [[Hlam]] to share his warning and was invited to return.
-- Received 78 gp from the fenced warehouse loot.
-- Was contacted by a [[Talking Cat|talking cat]], a familiar or other spell effect used by [[Melannor Fellbranch]], and assigned to investigate [[Scarecrow Trouble]].
-- Received [[Melannor Fellbranch]]'s approval to join the Gray Hands and plans to do so when able.
-- Reached level 3.
-- Bought books and [[Sunbeam Tea]] before returning to visit Hlam.
-- Purchased *[[Demonology - Incubi and Succubi|Demonology: Incubi and Succubi]]*.
-- Foraged for and sold 100 gp worth of herbs and spices to an apothecary.
-
-### Session 3
-
-- Sent a courier to [[Melannor Fellbranch]] asking what the [[Emerald Enclave]] knew about [[Gralhund Villa]]; the response contained nothing of note.
-- Witnessed the Speak with Dead questioning connected to the [[Fireball at Trollskull Manor]].
-
-### Session 4
-
-- Fought Zhentarim attackers at [[Gralhund Villa]].
-- Went downstairs with [[Lilith D Gluv]] and [[Joe Bauers]] to fight the remaining thugs.
-- Recognized Cordan's drawing as the holy symbol of [[Siamorphe]].
-- Reached level 4.
-
-### Session 5
-
-- Sent [[Dick Mixon]] a Paper Bird with the party's destination after the [[Cassalanter Mausoleum]] investigation.
-- Helped evacuate the prisoners from the [[Abandoned Windmill]] and helped kill the trapped spined devils.
-- Searched Dick's library with [[Cordan]] for information on aboleths but found nothing.
-- Found no traps on the door beneath the [[Old Tower]].
-- Took the first watch while the party rested before opening the [[Vault of Dragons]].
-- Was enthralled by a magical fresco and resisted the party's attempts to pull him away until they destroyed it.
-- Opened a hidden passage by confessing in Dwarvish, "It was me, I was the one who attempted to poison the matron."
-- Received 20,000 gp as his personal share of the Vault hoard.
-- Reached level 5.
-
-### Session 6
-
-- Told [[Laeral Silverhand]] about his escape from darkness and personal rebirth while declining to revisit details of his life below ground.
-- Used Disguise Self while [[Yagra]] testified under Zone of Truth.
-- Helped kill two [[Grell|grells]] and delivered one corpse to the [[Emerald Enclave]].
-- Gained 2 Enclave renown, reaching 3, and received a [[Charm of Heroism]].
-- Asked [[Melannor Fellbranch]] about [[Asmodeus]] and was warned that he is the supreme master of the Nine Hells.
-- Waited in the hidden scrying room during [[Dick Mixon]]'s meeting with [[Victoro Cassalanter]].
-
-### Session 7
-
-- Bought a silver sword, moon lilies, incense, and candles before appealing to [[Eilistraee]] for help protecting the [[Cassalanter Children|Cassalanter twins]].
-- Received Eilistraee's promise to try to claim and protect the twins' souls.
-- Led prayers at the [[Temple of Eilistraee]] while Eilistraee saved the twins from [[Asmodeus]].
-- Received a letter from [[Hlam]] asking the party to help choirmaster [[Gwendolan]].
-- Helped recover all eight missing [[Campestri]], including retrieving two from a twenty-foot rocky outcrop.
-- Returned to Hlam with tea, books, and news about the choirmaster.
-- During the six-month downtime, pursued equipment upgrades and hunted or gathered for income and sustenance. The exact upgrades and proceeds were not recorded.
-
-### Session 8
-
-- Received an [[Earring of Message]] and two [[Clockwork Amulet|Clockwork Amulets]] from [[Dick Mixon]] during the investiture ceremony.
-- Also received a [[Flying Broom]] from Dick during the ceremony.
-- Attended [[The Black Key]]'s grand opening.
-- Was the only party member who did not participate in [[Bagman's Bet]].
-
-### Session 9
-
-- Spotted the active [[Skyhorn]] lighthouse and its unsecured, wind-blown door with [[Cordan]].
-- Dealt most of the damage to the water elemental attacking the hired ship while under Haste from [[Dick Mixon]].
-
-### Session 10
-
-- Flew to the top of [[Skyhorn]] on his [[Flying Broom]], which [[Cordan]] sent down to him, then attacked the eelfolk from the stairs.
-- Dropped 30 feet down the trapdoor ladder after three fleeing eelfolk and killed them before they could warn anyone below.
+### [[Session 9]]
+- Did most of the damage to the water elemental (with Haste).
+### [[Session 10]]
+- Flew up [[Skyhorn]] on the [[Flying Broom|broom]] Cordan sent down; dropped 30 feet down the hidden ladder and killed the last three eelfolk.
 
 ## Mechanical Snapshot
 
-Level 2 snapshot imported from [[Raw Notes/fvtt-Actor-mr.-t-(tathlynd)-Ff5BDv9WOp0oULeE.json]] on 2026-10-03. Updated level 5 mechanics have not yet been provided.
+Source: FoundryVTT export [[Raw Notes/fvtt-Actor-mr.-t-(tathlynd)-Ff5BDv9WOp0oULeE.json]]. Level 2 snapshot; level 5 mechanics not yet provided.
 
-- Level: 2.
-- Hit points: 20.
-- Armor Class: 16.
-- Initiative: +5.
-- Spell save DC: 12.
-- Spell attack bonus: +4.
+- Level: Ranger 2
+- Hit points: 20
+- Armor Class: 16
+- Initiative: +5
+- Spell save DC: 12
+- Spell attack: +4
 
-## Ability Scores
-
-| Ability | Score | Modifier | Save |
+| Ability | Score | Mod | Save |
 | --- | ---: | ---: | ---: |
-| Strength | 13 | +1 | +3 |
-| Dexterity | 20 | +5 | +7 |
-| Constitution | 15 | +2 | +2 |
-| Intelligence | 15 | +2 | +2 |
-| Wisdom | 15 | +2 | +2 |
-| Charisma | 14 | +2 | +2 |
+| STR | 13 | +1 | +3 |
+| DEX | 20 | +5 | +7 |
+| CON | 15 | +2 | +2 |
+| INT | 15 | +2 | +2 |
+| WIS | 15 | +2 | +2 |
+| CHA | 14 | +2 | +2 |
 
-## Skill Proficiencies
+### Skills
+- Arcana +4, Investigation +4, Nature +4, Perception +4, Stealth +7, Survival +4
 
-- Arcana: +4.
-- Investigation: +4.
-- Nature: +4.
-- Perception: +4.
-- Stealth: +7.
-- Survival: +4.
+### Languages
+- Common, Deep Speech, Draconic, Dwarvish, Elvish, Gnomish, Sylvan
 
-## Languages
-
-- Common.
-- Draconic.
-- Dwarvish.
-- Elvish.
-- Gnomish.
-- Sylvan.
-- Undercommon.
-
-## Class, Race, and Background Features
-
-### Ranger
-
-- Favored Enemy: drow and duergar.
-- Deft Explorer.
-- Fighting Style: Archery.
-- Spellcasting.
-- Spellcasting Focus.
-
-### Drow
-
-- Superior Darkvision.
-- Keen Senses.
-- Fey Ancestry.
-- Trance.
-- Sunlight Sensitivity.
-- Drow Magic.
-- Drow Weapon Training.
-
-### Haunted One
-
-- Heart of Darkness.
-
-## Spells
-
-### Spell Slots
-
-- 1st-level slots: 2.
-
-### Cantrips
-
-- Dancing Lights.
+### Features
+- Ranger: Favored Enemy (drow and duergar), Deft Explorer, Fighting Style (Archery), Spellcasting, Spellcasting Focus
+- Gloom Stalker (subclass listed; level 3 features not in export)
+- Drow: Superior Darkvision, Keen Senses, Fey Ancestry, Trance, Sunlight Sensitivity, Drow Magic, Drow Weapon Training
+- Haunted One: Heart of Darkness
 
 ### Spells
+- 1st-level slots: 2
+- Cantrip: Dancing Lights
+- Drow Magic: Faerie Fire, Darkness
+- Known: Goodberry, Zephyr Strike
 
-- Darkness.
-- Faerie Fire.
-- Goodberry.
-- Zephyr Strike.
+### Equipment
+- Equipped: green Leather Armor, 2 Shortswords, Longbow, full-face stag mask, long green leather gloves, green leather high boots, Manacles, Common Clothes
+- Carried: 37 Arrows, 2 Backpacks, Chest, 2 Crowbars, 2 Hammers, 3 Wooden Stakes, Holy Symbol, Holy Water, Steel Mirror, Oil, 2 Tinderboxes, 13 Torches, 10 Pitons, 10 Rations, Waterskin, Hempen Rope (50 ft), green ribbon choker
 
-## Equipment
-
-### Equipped
-
-- Leather Armor, green.
-- 2 Shortswords.
-- Longbow.
-- Full face stag mask.
-- Long leather gloves, green.
-- Leather high boots, green.
-- Manacles.
-- Common Clothes.
-
-### Carried
-
-- Backpack.
-- Chest.
-- Crowbar.
-- Hammer.
-- 3 Wooden Stakes.
-- Holy Symbol.
-- Holy Water.
-- Steel Mirror.
-- Oil.
-- Tinderbox.
-- 13 Torches.
-- Green ribbon designed to be worn as a choker.
-- 10 Pitons.
-- 10 Rations.
-- Waterskin.
-- Hempen Rope, 50 feet.
-- 37 Arrows.
-- [[Earring of Message]].
-- 2 [[Clockwork Amulet|Clockwork Amulets]].
-
-## Currency (Foundry Snapshot)
-
-These values predate later campaign transactions. See [[Party#Finances]] for the Session 5 Vault allocation.
-
-- Platinum: 0.
-- Gold: 60.
-- Electrum: 0.
-- Silver: 1.
-- Copper: 6.
+### Currency (export)
+- 60 gp, 1 sp, 6 cp
 
 ## Open Questions
-
-- What elven settlement did Dirlem take Tathlynd to?
+- Age is exported as "!75"; what is the intended value?
+- Has he officially joined the Gray Hands?

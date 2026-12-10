@@ -1,17 +1,14 @@
 ---
 type: npc
-status: known
-source: Raw Notes/Session 8.md
-source_note: Identity clarified by the user on 2026-11-08.
+source:
+  - Raw Notes/Session 8.md
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - npc
-  - warforged
-  - wizard
 ---
 
 # Paradox
 
-Paradox is a level-5 Warforged Chronurgy wizard created for a different campaign.
+A level 5 warforged Chronurgy wizard (a character from another campaign).
 
-During [[Session 8]], Paradox fought [[Lilith D Gluv]] in [[The Black Key]]'s arena. Lilith won an extremely close fight through massive damage, after which [[Dick Mixon]] cast Revivify on Paradox.
-
+Fought [[Lilith D Gluv]] in [[The Black Key]]'s arena in [[Session 8]]. Lilith won an extremely close fight through massive damage, and [[Dick Mixon]] cast Revivify on Paradox.

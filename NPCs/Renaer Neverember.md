@@ -1,14 +1,18 @@
 ---
 type: npc
-status: rescued
-source: Raw Notes/Session 1.md
+status: alive
+source:
+  - Raw Notes/Session 1.md
+  - Raw Notes/Session 3.md
 tags:
   - npc
 ---
 
 # Renaer Neverember
 
-[[Cordan]] found Renaer whimpering in a closet beneath the stairs at the [[Zhentarim Warehouse]] during [[Session 1]]. [[Dick Mixon]] recognized him.
+Son of the Open Lord at the time (see [[Dagult Neverember]]); [[Dick Mixon]] recognized him.
 
-The party escorted Renaer home but declined his offer to accompany them.
-
+## Campaign
+- Found by [[Cordan]] in a closet under the stairs of the [[Zhentarim Warehouse]], whimpering. Offered to join the party; declined. Taken home ([[Session 1]]).
+- [[Dalakhar]] sought the party because they "saved the Open Lord's son."
+- Joe's export notes: "rich noble last seen... 3 dragon ante left at midnight - 5 guys followed out."

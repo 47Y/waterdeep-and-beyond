@@ -1,9 +1,11 @@
 ---
 type: character
 status: player character
-created: 2026-10-03
-source: FoundryVTT actor export
-source_file: Raw Notes/fvtt-Actor-twizzle-X2RoslrAWh7zbnGc.json
+source:
+  - Raw Notes/fvtt-Actor-twizzle-X2RoslrAWh7zbnGc.json
+  - Raw Notes/Session 1.md through Session 10.md
+  - Codex folder (prior vault notes, including earlier user clarifications)
+  - user answer 2026-12-09
 tags:
   - character
   - player-character
@@ -11,229 +13,102 @@ tags:
 
 # Twizzle
 
+Half-elf hexblade warlock and member of the [[Party]]; survivor of the [[Attack on the Dawnveil Family]].
+
 ## Summary
 
-- Player character.
-- Level 5 Half-Elf Warlock.
-- Patron: The Hexblade.
-- Background: Sailor.
-- Rules: D&D 5e 2014.
+- Race: Half-Elf. Class: Warlock (The Hexblade). Background: Sailor.
+- Current level: 5.
+- Sent to the party by [[Obaya Uday]].
+- Member of the [[Gray Hands]] and the [[Emerald Enclave]] (renown 3).
+- Faith: [[Hadar]] (as exported).
+- Personal goals: excise corruption from the guard; justice for her family (see [[Investigate Lord Zulpair]], [[Find Azura Dawnveil]]).
 
-## Narrative Details
+## Background (from the Foundry export biography)
 
-- Age: 80.
-- Gender: Female.
-- Alignment: chaotic good.
-- Faith: [[Hadar]].
-- Appearance: hazel eyes, dark brown hair, light skin, 6'3", 150 lb.
-- Survivor of a vicious attack on her family's merchant ship.
-- Her downtime investigation identified [[Lord Zulpair]] as responsible for destroying her home and attacking her family.
-- Her family is the [[Dawnveil Family]], legitimate merchants who were framed as pirates and murdered by bribed guards.
-- Her grandmother, [[Azura Dawnveil]], is the only known survivor and was last known to have been taken to Zulpair.
-- Is in hiding because she suspects they are looking for her.
-- Contact: [[Obaya Uday]], a cleric of [[Waukeen]]. The nature of their connection is unknown.
-- Trait: never passes up a friendly wager.
-- Ideal: Fairness.
-- Bond: has a paramour in a harbor town whose eyes nearly stole her from the sea.
-- Flaw: once she starts drinking, it is hard for her to stop.
+- Survived a vicious attack on her family's merchant ship. Suspected corrupt guards or lords; was in hiding because she believed they were looking for her.
+- Biography note: "Oraya is my contact." This is [[Obaya Uday]] (confirmed by the user).
+- Age 80; 6'3", 150 lb; female; hazel eyes, dark brown hair, light skin. Alignment: chaotic good.
+- Trait: Never passes up a friendly wager.
+- Ideal: Fairness. "We all do the work, so we all share in the rewards." (Lawful)
+- Bond: A paramour in a harbor town whose eyes nearly stole her from the sea.
+- Flaw: Once she starts drinking, it's hard to stop.
+
+## Family
+
+- Family: the [[Dawnveil Family]]; Dawnveil is her family name. Whether "Twizzle" is her given name or a pseudonym: Unknown.
+- Grandmother: [[Azura Dawnveil]], survived the attack; last known to have been taken to [[Lord Zulpair]].
+- Twizzle says most of what the official investigation papers say about her family are lies.
 
 ## Campaign Events
 
-### Session 1
-
-- Was sent by [[Obaya Uday]] to meet the party at [[The Yawning Portal]].
-- Slipped away to investigate [[Old Xoblob Shop]] while the party examined the site of a bloody clash in the Dock Ward.
-- Questioned patrons at [[The Skewered Dragon]] with [[Dick Mixon]].
-- Helped question the surviving kenku at the [[Zhentarim Warehouse]].
-- Used Divine Sense in [[Trollskull Manor]] and discovered a [[Spectral Bartender|spectral bartender]].
-
-### Session 2
-
-- Joined the [[Gray Hands]].
-- Altered her contract so [[Dick Mixon]] would pay for her climbing gear.
-- Gained two levels of exhaustion while climbing [[Mount Waterdeep]].
-- Asked [[Vajra Safahr]] to help with her goal of removing corruption from the guard.
-- Asked Vajra about purchasing magic items, particularly a Ring of Protection.
-- Received 78 gp from the fenced warehouse loot.
-- Joined the [[Emerald Enclave]].
-- Reached level 3.
-- Researched Hadar during downtime and was told she would receive information between sessions.
-
-### Session 3
-
-- Found five high-quality gems worth 100 gp each after the [[Fireball at Trollskull Manor]].
-- Recognized the recovered necklace as a [[Necklace of Fireballs]].
-- Witnessed the Speak with Dead questioning connected to the investigation.
-
-### Session 4
-
-- Fought Zhentarim attackers at [[Gralhund Villa]].
-- Recognized Cordan's drawing as the holy symbol of [[Siamorphe]].
-- Reached level 4.
-
-### Session 5
-
-- Used a Paper Bird to update [[Dick Mixon]] about the surveillance of [[Cassalanter Villa]].
-- Used Misty Step to join [[Cordan]] on a rooftop and helped kill three trapped spined devils.
-- Used Misty Step to reach the middle bridge door in the [[Vault of Dragons]] and secured a rope for the others.
-- Received 20,000 gp as her personal share of the Vault hoard.
-- Reached level 5.
-
-### Session 6
-
-- Told [[Laeral Silverhand]] that being surrounded by guards made her uneasy. They left open a future private conversation.
-- Helped kill two [[Grell|grells]] in the Dock Ward.
-- Gained 2 [[Emerald Enclave]] renown, reaching 3, and received a [[Charm of Heroism]].
-- Waited in the hidden scrying room during [[Dick Mixon]]'s meeting with [[Victoro Cassalanter]].
-
-### Session 7
-
-- Contacted [[Hadar]] with a drop of blood and a prayer while seeking help for the [[Cassalanter Children|Cassalanter twins]]. She experienced a sensation of being underwater followed by amusement and indifference; Hadar did not help.
-- Joined the prayers at the [[Temple of Eilistraee]] that saved the twins' souls.
-- Shot a moving bag carried by an old man, injuring his hand and freeing two [[Campestri]]. She tied him up and questioned him before releasing him.
-- Helped recover all eight missing Campestri for [[Gwendolan]].
-- During the six-month downtime, obtained +1 half plate and watched the guards for unusual activity. No surveillance results were recorded.
-
-### Session 8
-
-- Received an [[Earring of Message]] and two [[Clockwork Amulet|Clockwork Amulets]] from [[Dick Mixon]] during the investiture ceremony.
-- Fought [[Joe Bauers]] in [[The Black Key]]'s arena and lost decisively.
-- Confronted [[Lord Zulpair]], whom her downtime investigation connected to the destruction of her home and attack on her family.
-- Tried to follow Dick's Subtle Spell Sending instruction to “play it cool,” but glared at Zulpair and became aggressive.
-- Was given a drink and subtly directed to a nearby table by [[Cordan]].
-- Drew a [[Wand of Fireballs]] during [[Bagman's Bet]]; it remained with [[The Black Key]].
-
-### Session 9
-
-- Reviewed the [[Dawnveil Investigation Papers]], recognized the list of murdered relatives, and said most of the official account was false.
-- Recognized [[Skyhorn]] as a functional lighthouse that should have cost much more than Zulpair paid.
-- Traveled with the party to Skyhorn to continue investigating and search for [[Azura Dawnveil|her grandmother]].
-
-### Session 10
-
-- Followed [[Joe Bauers]] through [[Skyhorn]]'s front door to fight the eelfolk.
+### [[Session 1]]
+- Snuck off to look around [[Old Xoblob Shop]]; worked the [[The Skewered Dragon|Skewered Dragon]] patrons with Dick. Used Divine Sense at [[Trollskull Manor]] and found the spectral bartender.
+### [[Session 2]]
+- Joined the Gray Hands; amended the contract so Dick bought her climbing gear. Took 2 exhaustion climbing Mount Waterdeep.
+- Told [[Vajra Safahr]] of her goal to excise corruption from the guard; asked about buying a ring of protection.
+- Downtime: researched Hadar.
+### [[Session 3]]
+- Found 5 gems (100 gp each) on the bodies; recognized the [[Necklace of Fireballs]].
+### [[Session 5]]
+- Sent paper birds to Dick; Misty Stepped to rooftops and across the vault bridges.
+### [[Session 6]]
+- Told Laeral that being around guards makes her uneasy. Downtime plan: find Half Plate +1; watch the guards for unusual activity.
+### [[Session 7]]
+- Summoned Hadar with blood and prayer; felt amusement, then indifference, and raged. Hadar would not help. Joined the final prayer for the twins.
+- Shot an old man's bag during the campestri search and later questioned him.
+### [[Session 8]]
+- Lost an arena bout to Joe. Glared at [[Lord Zulpair]], whom her downtime research tied to the destruction of her home.
+- Learned from guards [[Fuski and Springmaul]] about the killing of her family (recorded at the start of the Session 9 notes).
+- Received an [[Earring of Message]] and two [[Clockwork Amulet|Clockwork Amulets]] from Dick at the [[Dick's Investiture as Open Lord|investiture]].
+- Drew a [[Wand of Fireballs]] in [[Bagman's Bet]]; it stayed with The Black Key.
+### [[Session 9]]
+- Identified most of the Dawnveil investigation as lies; recognized [[Skyhorn]].
 
 ## Mechanical Snapshot
 
-Level 2 snapshot imported from [[Raw Notes/fvtt-Actor-twizzle-X2RoslrAWh7zbnGc.json]] on 2026-10-03. Updated level 5 mechanics have not yet been provided.
+Source: FoundryVTT export [[Raw Notes/fvtt-Actor-twizzle-X2RoslrAWh7zbnGc.json]]. Level 2 snapshot; level 5 mechanics not yet provided.
 
-- Level: 2.
-- Hit points: 20.
-- Armor Class: 13.
-- Initiative: +2.
-- Spell save DC: 13.
-- Spell attack bonus: +5.
+- Level: Warlock 2
+- Hit points: 20
+- Armor Class: 13
+- Initiative: +2
+- Spell save DC: 13
+- Spell attack: +5
 
-## Ability Scores
-
-| Ability | Score | Modifier | Save |
+| Ability | Score | Mod | Save |
 | --- | ---: | ---: | ---: |
-| Strength | 13 | +1 | +1 |
-| Dexterity | 15 | +2 | +2 |
-| Constitution | 15 | +2 | +2 |
-| Intelligence | 15 | +2 | +2 |
-| Wisdom | 14 | +2 | +4 |
-| Charisma | 17 | +3 | +5 |
+| STR | 13 | +1 | +1 |
+| DEX | 15 | +2 | +2 |
+| CON | 15 | +2 | +2 |
+| INT | 15 | +2 | +2 |
+| WIS | 14 | +2 | +4 |
+| CHA | 17 | +3 | +5 |
 
-## Skill Proficiencies
+### Skills
+- Arcana +4, Deception +5, History +4, Intimidation +5, Persuasion +5, Religion +4
 
-- Arcana: +4.
-- Deception: +5.
-- History: +4.
-- Intimidation: +5.
-- Persuasion: +5.
-- Religion: +4.
+### Languages
+- Celestial, Common, Elvish, Giant, Infernal, Undercommon
 
-## Languages
-
-- Celestial.
-- Common.
-- Elvish.
-- Giant.
-- Infernal.
-- Undercommon.
-
-## Class, Race, and Background Features
-
-### Warlock
-
-- Pact Magic.
-- Hexblade's Curse.
-- Hex Warrior.
-- Eldritch Invocations.
-- Agonizing Blast.
-- Improved Pact Weapon.
-- Mask of Many Faces.
-
-### Half-Elf
-
-- Darkvision.
-- Fey Ancestry.
-- Skill Versatility.
-- Languages.
-
-### Sailor
-
-- Ship's Passage.
-
-## Spells
-
-### Pact Slots
-
-- Pact slots: 2.
-
-### Cantrips
-
-- Eldritch Blast.
-- Mage Hand.
+### Features
+- Warlock: Pact Magic, Hexblade's Curse, Hex Warrior, Eldritch Invocations (Agonizing Blast, Improved Pact Weapon, Mask of Many Faces)
+- Half-Elf: Darkvision, Fey Ancestry, Skill Versatility
+- Sailor: Ship's Passage
 
 ### Spells
+- Pact slots: 2
+- Cantrips: Eldritch Blast, Mage Hand
+- Known: Armor of Agathys, Arms of Hadar
+- At will: Disguise Self
 
-- Armor of Agathys.
-- Arms of Hadar.
-- Disguise Self.
+### Equipment
+- Equipped: Leather Armor, Light Crossbow, 2 Daggers, Fine Clothes, Paper Bird, Silk Rope (50 ft), Hempen Rope (50 ft)
+- Carried: Component Pouch, Backpack, 2 Pouches, Crowbar, Hammer, 10 Pitons, 10 Torches, Tinderbox, 10 Rations, Waterskin, Lucky Charm, Common Clothes
 
-## Equipment
-
-### Equipped
-
-- Fine Clothes.
-- Light Crossbow.
-- Leather Armor.
-- 2 Daggers.
-- Silk Rope, 50 feet.
-- Common Clothes.
-- Paper Bird.
-
-### Carried
-
-- Pouch.
-- Component Pouch.
-- Backpack.
-- Crowbar.
-- Hammer.
-- 10 Pitons.
-- 10 Torches.
-- Tinderbox.
-- 10 Rations.
-- Waterskin.
-- Hempen Rope, 50 feet.
-- Lucky Charm.
-- +1 Half Plate acquired during the six-month downtime; equipped status was not recorded.
-- [[Earring of Message]].
-- 2 [[Clockwork Amulet|Clockwork Amulets]].
-
-## Currency (Foundry Snapshot)
-
-These values predate later campaign transactions. See [[Party#Finances]] for the Session 5 Vault allocation.
-
-- Platinum: 1.
-- Gold: 73.
-- Electrum: 13.
-- Silver: 0.
-- Copper: 0.
+### Currency (export)
+- 1 pp, 73 gp, 13 ep
 
 ## Open Questions
-
-- What is Obaya Uday's relationship to Twizzle?
-- What harbor town is connected to Twizzle's paramour?
+- Twizzle used Divine Sense in Session 1, which is not on her warlock export. Correct as written?
+- Is "Twizzle" her given name or a pseudonym?

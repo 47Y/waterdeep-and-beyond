@@ -2,68 +2,53 @@
 type: index
 status: active
 tags:
-  - character
   - party
 ---
 
 # Party
 
-- [[Cordan]].
-- [[Dick Mixon]].
-- [[Joe Bauers]].
-- [[Lilith D Gluv]].
-- [[Mr. T (Tathlynd)]].
-- [[Twizzle]].
+| Character | Race / Class | Sent by |
+| --- | --- | --- |
+| [[Cordan]] | Eladrin Druid (Stars) | Already seated with Dick |
+| [[Dick Mixon]] | Human Bard (Eloquence) | Organizer |
+| [[Joe Bauers]] | Human Fighter 1 / Barbarian 4 (Ancestral Guardian) | [[Saeth Cromley]] |
+| [[Lilith D Gluv]] | Aasimar Paladin (Conquest) | Invited by Dick (previous connection) |
+| [[Mr. T (Tathlynd)]] | Drow Ranger (Gloom Stalker) | [[Melannor Fellbranch]] |
+| [[Twizzle]] | Half-Elf Warlock (Hexblade) | [[Obaya Uday]] |
+
+All six reached level 5 at the end of [[Session 5]] (milestone leveling).
 
 ## Formation and Employment
 
-The group formed at [[The Yawning Portal]] in [[Session 1]]. [[Dick Mixon]] offered each member 100 gp for one season of work, with half paid in advance, a possible performance bonus, and required equipment supplied. The work could be anything Dick needed as long as it did not seem morally reprehensible. [[Joe Bauers]] was the only member who did not agree immediately.
+Formed at [[The Yawning Portal]] in [[Session 1]]. Dick's offer: "I will pay 100 gold to you for one season of work with the ability for a bonus depending on quality of your work." The work is "whatever I need as long as it does not seem morally reprehensible," and Dick provides any equipment required. Half was paid up front. Joe was the only one who did not agree immediately. Dick's real purpose was to help [[Volothamp Geddarm|Volo]].
 
-During [[Session 7]], the original one-season contract elapsed. The whole party accepted a renewed one-year contract with the same terms as the original agreement other than its length.
+In [[Session 7]] the party was paid for its time and offered the arrangement again for a year. The whole party accepted the renewed one-year contract on the same terms.
 
-## Property
+## Property and Bases
 
-- [[Trollskull Manor]], acquired as payment from [[Volothamp Geddarm|Volo]] for rescuing [[Floon Blagmaar]].
-
-## Current Status
-
-- All six party members reached level 5 at the end of [[Session 5]].
-- [[Lilith D Gluv]] was released after all charges connected to [[Cassalanter Villa]] were dropped.
-- Trollskull Manor is being renovated for use as a tavern.
-- Current negotiated renovation cost: 1,000 gp total as of [[Session 3]].
-- The planned [[Planned Six-Month Downtime|six-month downtime]] was completed during [[Session 7]]. Based on current player recollection, all proposed activities occurred.
-- After interviewing with the [[Lords of Waterdeep]], [[Dick Mixon]] became Open Lord. [[Laeral Silverhand]] now serves as an advisor; no other role was disclosed to the players.
-- Dick's formal investiture took place during [[Session 8]], followed by the grand opening of [[The Black Key]].
-- During the investiture, each of Dick's five companions received an [[Earring of Message]] and two [[Clockwork Amulet|Clockwork Amulets]]. [[Cordan]] also received a [[Survival Mantle]] and [[Mr. T (Tathlynd)]] a [[Flying Broom]], while Joe's additional personal gift remains unidentified.
+- [[Trollskull Manor]]: deed from Volo for rescuing Floon; renovated as a tavern.
+- [[Mixon Manor]]: Dick's home and the party's usual base; vault beneath holds the Vault gold.
+- [[The Black Key]]: tavern/casino/arena created by Joe.
+- [[Cassalanter Villa]]: the party now owns its resources; details pending from the DM.
 
 ## Faction Memberships
 
-- [[Gray Hands]]: [[Joe Bauers]], [[Lilith D Gluv]], and [[Twizzle]]. [[Mr. T (Tathlynd)]] plans to join.
-- [[Emerald Enclave]]: Tathlynd, [[Cordan]], Twizzle, and Joe; each currently has 3 renown.
+- [[Gray Hands]]: Joe, Lilith, Twizzle, Mr. T.
+- [[Emerald Enclave]]: Mr. T, Cordan, Twizzle, Joe; renown 3 each (1 from the scarecrows, 2 from the grell).
 
-## Current Investigation
+## Investiture Gifts
 
-The party exposed [[Victoro Cassalanter]]'s bargain with [[Asmodeus]], leading [[Laeral Silverhand]] to detain Victoro, [[Ammalia Cassalanter]], their children, guards, and staff. On [[Founders' Day]], the party helped [[Eilistraee]] save [[Elzerina Cassalanter]] and [[Terenzio Cassalanter]] from forfeiting their souls. See [[Save the Cassalanter Twins]].
-
-The perpetrators of the [[Investigate the Bank Robberies|bank robberies]] being blamed on the [[Zhentarim]] remain unknown.
-
-The party's investigation established that [[Lord Zulpair]] paid guards to provoke the attack on the [[Dawnveil Family]], who were legitimate merchants rather than pirates. About a dozen guards were implicated and arrested. See [[Investigate Lord Zulpair]].
-
-[[Azura Dawnveil]], Twizzle's grandmother, survived and was last known to have been taken to Zulpair. The party has reached [[Skyhorn]] to [[Find Azura Dawnveil|search for her]] and continue investigating Zulpair's suspiciously cheap lighthouse purchase.
-
-In [[Session 10]], the party fought twelve eelfolk at Skyhorn and learned from its [[Skyhorn Lighthouse Keeper|keeper]] that an unidentified person is restrained in the basement behind a hidden trapdoor.
-
-[[Cordan]] also identified a [[Hooded Cubic Gate Observer|hooded observer]] showing unusual interest in [[Laeral's Cubic Gate]].
+At [[Dick's Investiture as Open Lord]] Dick gave each companion an [[Earring of Message]] and two [[Clockwork Amulet|Clockwork Amulets]]. Cordan also got a [[Survival Mantle]], Mr. T a [[Flying Broom]], and Joe a further gift whose name was not recorded.
 
 ## Finances
 
-- Each party member received 20,000 gp from the Vault, deposited through the [[Temple of Waukeen]].
-- 120,000 gp is reserved for party business expenses.
-- 260,000 gp was allocated for return to Waterdeep. [[Dick Mixon]] delivered 250,000 gp first; the remaining 10,000 gp is still intended for return.
-- [[Dick Mixon]] holds the thirty gemstones worth 100 gp each.
-- The [[Vault Side-Room Treasure]] is stored with the remaining Vault assets beneath [[Dick's Manor]].
-- Approximately 980,000 gp and other resources were found at [[Cassalanter Villa]]. The party now owns estate resources, but the complete inventory and final disposition are pending DM clarification and are not treated as available funds.
+- Session 2 warehouse loot: 1,040 gp fenced; Cordan 40%, Dick 30%, others 78 gp each (Dick kept the remainder).
+- [[Vault of Dragons]]: each member kept 20,000 gp; 120,000 gp set aside for business expenses; 260,000 gp returned to the city (Dick presented a 250,000 gp banknote to Laeral; the rest: To be added). Funds were deposited at the [[Temple of Waukeen]].
+- 30 gemstones (100 gp each) given up by [[Aurinax]]; the vault side-room treasure was also taken.
+- About 150 lb of [[Wyvern Hide]] left after the campestri rescue.
 
-## Other Shared Resources
+## Current Situation (end of Session 10)
 
-- Approximately 150 pounds of [[Wyvern Hide]].
+- Dick is Open Lord of Waterdeep.
+- At [[Skyhorn]], investigating [[Lord Zulpair]] and searching for [[Azura Dawnveil]]. Twelve eelfolk defeated; a prisoner is restrained behind a hidden trapdoor in the basement.
+- Open leads: [[Investigate the Bank Robberies]], [[Hooded Observer at Bagman's Bet]], [[Hlam's Warning]].

@@ -1,27 +1,20 @@
 ---
 type: faction
-status: known
 aliases:
   - Grey Hands
   - Force Grey
-source: Raw Notes/Session 2.md
+  - Force Gray
+source:
+  - Raw Notes/Session 2.md
+  - Raw Notes/Session 6.md
+  - user answer 2026-12-09
 tags:
   - faction
-  - waterdeep
 ---
 
 # Gray Hands
 
-The Gray Hands are also called Force Grey. [[Vajra Safahr]], the Blackstaff, invited the party to join during [[Session 2]].
+Group led by the Blackstaff, [[Vajra Safahr]]; also called Force Grey (spelled Grey/Gray in the notes). Fellbranch calls it reputable.
 
-## Party Members
-
-- [[Joe Bauers]] joined immediately.
-- [[Lilith D Gluv]] joined immediately.
-- [[Twizzle]] joined immediately.
-- [[Mr. T (Tathlynd)]] plans to join after receiving approval from [[Melannor Fellbranch]].
-
-## Completed Assignments
-
-- [[Consult Hlam]]
-
+- Members: [[Joe Bauers]], [[Lilith D Gluv]], [[Twizzle]], [[Mr. T (Tathlynd)]].
+- First task: [[Hlam's Warning]].

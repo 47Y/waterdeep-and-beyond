@@ -1,7 +1,6 @@
 ---
 type: session
 session: 4
-status: completed
 source: Raw Notes/Session 4.md
 tags:
   - session
@@ -9,67 +8,33 @@ tags:
 
 # Session 4
 
+Previous: [[Session 3]]. Recap: [[Session 4 Recap]]. Next: [[Session 5]].
+
 ## Gralhund Villa
 
-The party staked out [[Gralhund Villa]] before entering. [[Cordan]] picked the gate lock with thieves' tools, and the party entered through a side door into what appeared to be barracks or servants' quarters.
-
-After moving through the house unseen, they reached the kitchen. They could hear activity upstairs and saw Zhentarim thugs in the next room, but chose to sneak upstairs rather than confront them.
-
-The party heard fighting through a wall. [[Joe Bauers]] kicked in the wrong door while trying to intervene. A thug came upstairs to investigate, and [[Dick Mixon]] convinced him that the party were Zhentarim reinforcements. The thug led them to the correct room.
-
-The party joined the fight and killed the Zhentarim attackers with help from the Gralhund house guards. [[Lilith D Gluv]], [[Mr. T (Tathlynd)]], and Joe then went downstairs to fight the two remaining thugs.
-
-Lilith was knocked unconscious. The thug who felled her struck her again, causing two failed death saves. Joe called for help, and Cordan ran to the stairs and cast Healing Word.
-
-Dick continued speaking with [[Yalah Gralhund]]. She claimed the [[Stone of Golorr]] had already been sent to its next owners, the Cassalanters. As the City Watch approached, the party escaped from the back balcony to avoid being seen.
-
-Dick detected magic from the barn and identified [[Horseshoes of Speed]], but left them in place.
+- The party staked out [[Gralhund Villa]]; Cordan picked the gate lock. They entered through a side door into barracks or servants' quarters and reached the kitchen, hearing noise upstairs and seeing Zhentarim thugs in the next room. They snuck upstairs.
+- Upstairs: fighting behind a wall. Joe kicked in the wrong door. A thug came up; Dick convinced him the party were Zhentarim, and he led them to the fight. The party helped the Gralhund house guards kill the thugs.
+- Lilith, Mr. T and Joe went down to finish two more thugs. Lilith was knocked out and critically hit (2 failed death saves); Cordan cast Healing Word from the stairs.
+- [[Yalah Gralhund|Lady Gralhund]] told Dick the stone had already been sent to its next owners, the Cassalanters. The watch approached; the party left via the back balcony.
+- Dick detected horseshoes of speed in the barn and left them.
 
 ## Cassalanter Villa
 
-The party went to [[Cassalanter Villa]] hoping to intercept the Stone. While preparing to infiltrate, Lilith failed to remain stealthy and instead approached the gate guards directly. They sent her away.
+- The party went to [[Cassalanter Villa]] to intercept the stone. Lilith approached the guards, was turned away, then returned disguised with dirt claiming she was sent to deliver the stone.
+- The head servant, a well-dressed tiefling, took her to the cellar and demanded how she knew of the stone. She handed him a random rock and tried Command (sleep); he saved and they fought. Lilith killed him; he became a doppelganger in death.
+- Lilith hid in a clothing chest and was found. She survived several rounds against [[Victoro Cassalanter]], [[Ammalia Cassalanter]] and an unnamed noble, then claimed a friend bet her she couldn't get into the house. She was bound, blindfolded and handed to the city watch.
 
-Lilith returned after disguising herself with dirt and claimed she had been sent to deliver the Stone. A well-dressed tiefling serving as the head servant brought her inside. Only Cordan observed this exchange, and he did not act immediately.
+## Cordan's Scouting
 
-The servant took Lilith to the cellar, confronted her about how she knew of the Stone, and received an ordinary rock she had selected as a decoy. Lilith cast Command in an attempt to make him sleep, but he resisted and combat began.
-
-Lilith killed the servant after taking one hit. On death, he reverted to his true form as a [[Cassalanter Doppelganger|doppelganger]]. Hearing approaching footsteps, Lilith hid in a clothing chest but was immediately found.
-
-Lilith survived several rounds of attacks from [[Victoro Cassalanter]], [[Ammalia Cassalanter]], and an unidentified noble. She claimed that a friend had bet she could not enter the villa. Victoro decided to turn her over to the City Watch. Lilith agreed, and was bound, blindfolded, and led outside.
-
-## Cordan's Reconnaissance
-
-Hearing concerning sounds, Cordan gathered the rest of the party and proposed scouting as a spider. After the party agreed, he transformed and followed Lilith's route.
-
-As he entered the cellar, Lilith was being carried out by the three people who had fought her. While they were occupied with the guards, Cordan searched the cellar. He found:
-
-- The dead doppelganger.
-- A room containing a painting of the holy symbol of [[Siamorphe]]. Cordan did not recognize it at the time; Tathlynd, Dick, and [[Twizzle]] later identified his drawing.
-
-Victoro and Ammalia returned without the unidentified noble. They did not notice Cordan, who followed them while remaining in spider form.
-
-The Cassalanters dragged the doppelganger's body to the holy-symbol painting and pressed the sun portion, opening a secret door. Beyond it, they placed the body in one of several empty cells.
-
-They then descended, retrieved red robes and devil masks from a closet, and entered a large chamber resembling an underground temple to [[Asmodeus]], dominated by a 30-foot statue. Around a dozen other masked and robed figures were present.
-
-The group chanted in a language Cordan did not recognize. The party is confident that it was Infernal because of the connection to Asmodeus, but this remains unconfirmed. When the chanting ended, Victoro declared, "Founder's Day approaches," and the group cheered.
-
-Cordan withdrew before the gathering dispersed. Rather than open the secret door, he used Fey Step to teleport through a small gap in its imperfect seal. He left the villa, returned to his Eladrin form, and rejoined the party.
+- Hearing concerning sounds, Cordan (with the party's agreement) took spider form and followed.
+- In the cellar: the dead doppelganger and a room with a painting of [[Siamorphe]]'s holy symbol (Cordan didn't know it; Mr. T, Dick and Twizzle recognized his drawing).
+- Victoro and Ammalia pushed the sun on the symbol to open a secret door, stored the body in one of several empty cells, then put on red robes and devil masks from a closet downstairs.
+- In a large underground temple with a 30-foot statue of [[Asmodeus]], about a dozen robed, masked figures chanted (Cordan assumes Infernal). Victoro then said in Common, "Founder's Day Approaches," and the group cheered. (See [[Cult of Asmodeus]].)
+- Cordan Fey Stepped through the imperfect seal of the secret door and left the villa.
 
 ## Aftermath
 
-Lilith was taken into City Watch custody. The rest of the party did not follow because they knew where she was being taken and believed they could do little until Cordan returned with information.
-
-Cordan led the group to [[Dick's Manor]]. Over a late dinner around midnight, he described what he had seen and drew the holy symbol, devil masks, and amulets worn by the robed figures. Tathlynd, Dick, and Twizzle recognized the symbol of Siamorphe.
-
-Cordan used Eladrin Trance to gain proficiency with cartographer's tools overnight and completed a [[Cordan's Map of Cassalanter Villa|map of the explored rooms]] in the morning.
-
-Dick proposed going to the guards or courts in the morning to help Lilith while the others returned to Cassalanter Villa for evidence. The party had not decided how to regain access or recover the doppelganger's body.
-
-During the long rest, everyone except Lilith reached level 4. Lilith's possible level-up was deferred until between sessions.
-
-## Open Questions
-
-- Was the ritual language actually Infernal?
-- Who was the unidentified noble who fought Lilith?
-
+- Lilith was taken by the city guards; the rest did not follow, waiting for Cordan's information.
+- Around midnight at [[Mixon Manor]], Cordan reported and drew the symbol, masks and amulets. He used his trance to gain cartographer's tools proficiency to map the rooms in the morning.
+- Dick planned to go to the guards/courts for Lilith while the others gathered evidence at the villa; no decision on how to get the doppelganger body.
+- Everyone but Lilith reached level 4 (Lilith possibly between sessions).

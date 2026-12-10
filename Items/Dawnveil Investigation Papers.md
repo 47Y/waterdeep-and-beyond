@@ -1,18 +1,16 @@
 ---
 type: item
-status: evidence
-source: Raw Notes/Session 9.md
+source:
+  - Raw Notes/Session 9.md
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - item
-  - evidence
-  - dawnveil
 ---
 
 # Dawnveil Investigation Papers
 
-[[Lord Zulpair]] sent these papers to [[Dick's Manor]] after being questioned about the [[Dawnveil Family]].
+Official papers on the attack on the [[Dawnveil Family]], sent to [[Mixon Manor]] by [[Lord Zulpair]] in [[Session 9]].
 
-The papers listed Twizzle's murdered relatives and contained circumstantial accusations that the Dawnveils were pirates, but no concrete evidence. [[Twizzle]] said most of the account was false.
-
-The list of guards in the paperwork matched the names provided during the confessions of [[Fuski and Springmaul]].
-
+- List [[Twizzle]]'s murdered relatives and accuse the family of piracy with circumstantial claims only; no concrete evidence.
+- Twizzle says most of it is false.
+- The guards named in them match those named in the confessions of [[Fuski and Springmaul]].

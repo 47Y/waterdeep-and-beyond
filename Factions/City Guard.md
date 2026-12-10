@@ -1,36 +1,22 @@
 ---
 type: faction
-status: known
-created: 2026-10-12
 source:
-  - Raw Notes/Session 9.md
   - Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion.md
+  - Raw Notes/Session 9.md
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - faction
-  - waterdeep
-  - public-knowledge
 ---
 
 # City Guard
 
-[[Waterdeep]]'s soldiers protect its walls, approach roads, civic buildings, and magisters. Street policing belongs to the [[City Watch]].
+Waterdeep's soldiers, separate from the street-policing [[City Watch]].
 
-- The Guard maintains a training camp in [[Undercliff]].
-- Guard patrols collect the monthly resident tax; see [[Waterdeep Money and Taxes]].
+## Campaign
+- [[Fuski and Springmaul]] and about a dozen other guards were paid by [[Lord Zulpair]] to provoke the [[Attack on the Dawnveil Family]]. [[Dick Mixon]] had the named guards arrested and briefed the real guard captain, who agreed to investigate.
+- [[Twizzle]] wants to root out corruption in the guard.
 
-## Dawnveil Murders
-
-During [[Session 9]], [[Fuski and Springmaul]] confessed that [[Lord Zulpair]] paid guards to provoke a confrontation with the legitimate merchant [[Dawnveil Family]]. About a dozen guards were implicated in the murders and resulting cover-up.
-
-Dick had the named guards arrested and briefed the actual guard captain, who agreed to investigate further.
-
-## Griffon Cavalry
-
-- The city's aerial defense force, based at Peaktop Aerie atop [[Mount Waterdeep]].
-- Riders use trained griffons and rings of feather falling for aerial maneuvers and rescues.
-- Flying over Waterdeep requires special licensing. Unauthorized aerial arrivals should expect interception.
-- Riders generally stay above rooftops because horses in the streets can excite the griffons.
-
-## Source
-
-[[Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion|Volo's Waterdeep Enchiridion]] — City Watch; Entering Waterdeep; The Griffon Cavalry; Undercliff. Public background, not a record of a party visit.
+## Public Knowledge (Volo's Enchiridion)
+- Protects the walls, approach roads, civic buildings and magisters; collects the monthly resident tax.
+- Keeps a training camp in Undercliff.
+- The Griffon Cavalry, based at Peaktop Aerie on [[Mount Waterdeep]], handles aerial defense; flying over the city needs a license and unauthorized fliers should expect interception.

@@ -1,18 +1,16 @@
 ---
-type: item-group
-status: used
-source: Raw Notes/Session 5.md
+type: item
+source:
+  - Raw Notes/Session 5.md
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - item
-  - key
-  - vault-of-dragons
 ---
 
 # Vault Keys
 
-The [[Stone of Golorr]] identified three keys required to open the [[Vault of Dragons]]:
+The three keys the [[Stone of Golorr]] named for opening the [[Vault of Dragons]]:
 
-- A silvered warhammer. The party used a decorative one made by [[Steam and Steel]].
-- Sunlight. The party redirected sunrise through twenty steel mirrors.
-- A unicorn. A toy unicorn purchased at [[Old Xoblob Shop]] was accepted.
-
+- A silvered warhammer: any would do; the party used a decorative one from [[Steam and Steel]] (see [[Silvered Warhammers]]).
+- Sunlight: redirected from sunrise underground through twenty steel mirrors.
+- A unicorn: a toy unicorn bought at [[Old Xoblob Shop]] was accepted.

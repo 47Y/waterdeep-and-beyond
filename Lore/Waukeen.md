@@ -1,13 +1,14 @@
 ---
-type: lore
-status: known
-source: Raw Notes/Session 7.md
+type: deity
+source:
+  - Raw Notes/Session 7.md
+  - Volo's Waterdeep Enchiridion
 tags:
-  - lore
   - deity
 ---
 
 # Waukeen
 
-Waukeen is the deity served by [[Obaya Uday]] and is associated with [[Archbishop Francis]]. During [[Session 7]], Francis relayed that Waukeen had no interest in intervening for the [[Cassalanter Children|Cassalanter twins]] because money was not involved and had little power in the situation.
+Goddess of wealth and trade. Her temple acts as a bank ([[Temple of Waukeen]]). Archbishop Francis said she had no interest in the Cassalanter twins ([[Session 7]]).
 
+Volo: Waukeentide (Tarsahk 1–10) gathers her holidays; Sornyn is shared with Lathander. ([[Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion|Volo's Waterdeep Enchiridion]])

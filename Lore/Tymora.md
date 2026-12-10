@@ -1,13 +1,11 @@
 ---
 type: lore
-status: known
-source: Raw Notes/Session 8.md
+source:
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - lore
-  - deity
 ---
 
 # Tymora
 
-Tymora is associated with luck. The customized [[Bagman's Bet Bag]] used by [[Cordan]] was blessed by Tymora, causing it to produce a random stored item whenever someone reached inside.
-
+Goddess associated with luck. She blessed the [[Bagman's Bet Bag]], which is why it hands out a random item to whoever reaches in.

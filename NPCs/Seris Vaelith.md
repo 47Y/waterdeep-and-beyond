@@ -1,28 +1,15 @@
 ---
 type: npc
-status: alive
-source: Raw Notes/Cordan Backstory.md
+source:
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - npc
-  - feywild
 ---
 
 # Seris Vaelith
 
-Seris Vaelith is [[Cordan]]'s younger sister.
+[[Cordan]]'s younger sister, around 90.
 
-## Details
-
-- Around 90 years old.
-- More socially graceful and conventional than Cordan.
-- Close with Cordan despite their differences.
-- Interested in Cordan's travels.
-- Probably knows more about Cordan than anyone else.
-- Still lives in [[Astraelith]].
-
-## Family
-
-- Father: [[Theron Vaelith]].
-- Mother: [[Maelira Vaelith]].
-- Brother: [[Cordan]].
-
+- More socially graceful and conventional than Cordan, but close to him and interested in his travels.
+- Probably knows him better than anyone.
+- Lives in [[Astraelith]] with their parents, [[Theron Vaelith]] and [[Maelira Vaelith]].

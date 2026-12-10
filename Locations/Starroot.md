@@ -1,7 +1,7 @@
 ---
 type: location
-status: known
-source: Raw Notes/Cordan Backstory.md
+source:
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - location
   - feywild
@@ -9,13 +9,7 @@ tags:
 
 # Starroot
 
-The Starroot is an ancient ash tree near [[Cordan]]'s home in [[Astraelith]].
+An ancient ash tree near [[Astraelith]], inhabited and guarded by the dryad [[Elyndra Moonbough]].
 
-## Details
-
-- Inhabited and guarded by [[Elyndra Moonbough]].
-- A cruel fomorian once trapped a fragment of a fallen star in its roots.
-- The star fragment poisoned the grove with cold, colorless light.
-- Cordan helped Elyndra guide the star back into the heavens.
-- Afterward, the Starroot bloomed for the first time in centuries and produced the [[Fey Branch]].
-
+- A cruel fomorian once trapped a fallen star fragment in its roots, poisoning the grove with cold, colorless light.
+- [[Cordan]] helped Elyndra guide the star back into the heavens. The tree then bloomed for the first time in centuries and produced the [[Fey Branch]].

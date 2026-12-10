@@ -1,35 +1,27 @@
 ---
 type: lore
-status: mystery
-source: Raw Notes/Cordan Backstory.md
+source:
+  - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - lore
-  - mystery
   - feywild
 ---
 
 # Starless Convergence
 
-The Starless Convergence is a rare celestial phenomenon witnessed by [[Cordan]] in the Feywild.
+A rare celestial phenomenon, said to occur once every several thousand years, that [[Cordan]] witnessed in the [[Feywild]].
 
-## Known Details
+## What He Saw
+- The Feywild constellations drifted out of alignment.
+- Stars vanished one by one, as if something were passing between them and the Feywild.
+- The sky formed a vast dark shape like an open eye ringed by broken antlers.
+- Cordan believes it was an omen rather than a natural event.
 
-- Occurs only once every several thousand years.
-- The constellations of the Feywild began drifting out of alignment.
-- Stars disappeared one by one, as though something was passing between them and the Feywild.
-- The sky formed a vast dark shape resembling an open eye surrounded by broken antlers.
-- Cordan believes it was an astronomical omen rather than a natural celestial event.
-
-## Cordan's Investigation
-
-- Cordan left the Feywild to understand what he saw.
-- He believes the Material Plane sky may contain information unavailable in [[Astraelith]].
-- He compares Feywild stars with Material Plane stars.
-- He keeps most of this research private.
-- During the six-month downtime in [[Session 7]], he worked with [[Laeral Silverhand]] at various points to discuss and study the stars.
+## His Investigation
+- He left [[Astraelith]] about a year and a half ago to understand it, thinking the Material Plane sky may hold answers his home does not.
+- He compares Feywild and Material Plane stars and keeps most of this private. See [[Cordan's Star Research]].
+- During the [[Six-Month Downtime]] he studied the stars with [[Laeral Silverhand]] at various points.
 
 ## Open Questions
-
-- What did the eye and broken antlers represent?
-- Why might [[Waterdeep]] matter to the omen?
-
+- What do the eye and broken antlers mean?
+- Why might [[Waterdeep]] matter to it?

@@ -1,36 +1,21 @@
 ---
 type: location
-status: opened
-source: Raw Notes/Session 5.md
+source:
+  - Raw Notes/Session 5.md
 tags:
   - location
-  - waterdeep
-  - vault
 ---
 
 # Vault of Dragons
 
-The party opened the Vault beneath the [[Old Tower]] during [[Session 5]].
+Dwarven vault beneath the [[Old Tower]] where [[Dagult Neverember]]'s gold was hidden. Opened in [[Session 5]].
 
-## Known Areas and Hazards
-
-- False iron doors surrounding the first chamber; only the upper-left set was real.
-- A fresco of dwarves battling goblins that enthralled [[Mr. T (Tathlynd)]] until the party destroyed it.
-- Three bridges over the entrance foyer, including unstable sections and a fifteen-foot gap.
-- A secret treasure room.
-- A forge room containing a magical hammer and anvil.
-- A hidden passage opened by speaking a secret never before told in Dwarvish.
-- A lower chamber containing the hoard guarded by [[Aurinax]].
-
-During the six-month downtime in [[Session 7]], [[Dick Mixon]] removed, dismantled, and sold the Vault's adamantine entrance doors to fund [[Dick's Magical Retail Network]].
-
-## Recovered Wealth
-
-The primary hoard contained 500,000 gp. [[Aurinax]] also released thirty gemstones worth 100 gp each.
-
-The party kept 20,000 gp per member, reserved 120,000 gp for business expenses, and allocated 260,000 gp for Waterdeep. [[Dick Mixon]] delivered a 250,000 gp banknote first, leaving 10,000 gp still intended for return.
-
-[[Dick Mixon]] retained the thirty gemstones. The [[Vault Side-Room Treasure]] was stored with the remaining Vault assets beneath [[Dick's Manor]].
-
-See [[Vault Side-Room Treasure]] for the additional recovered items.
-
+## Layout as Explored
+- Adamantine double doors: "THE THREE KEYS. BRING THEM FORTH." (Dwarvish). Keys: a silvered warhammer, sunlight (steel mirrors), a unicorn (toy).
+- Entry hall with false iron doors; only the top-left set is real.
+- Fresco of dwarves battling goblins that enthralls viewers (destroyed).
+- Hall with warhammer-shaped pillars, a cracked mosaic of a dwarf smith, and three crumbling bridges to adamantine doors.
+- Secret treasure room: five copper urns of coins, tourmalines, a ring of warmth, gold rings, blue quartz and a silver statuette of a dwarf priest of Moradin.
+- Northern room (Arcane Lock opens for dwarves): forge fresco; striking the anvil with the fresco's magic hammer grants 10 temporary hit points.
+- Middle room: "A secret never before told will part Dumathoin's lips." A true secret opens a trapdoor.
+- Lower level: the gold hoard guarded by [[Aurinax]].

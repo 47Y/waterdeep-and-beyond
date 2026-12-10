@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "",
+  "search": "-path:\"The Black Key/\"",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -53,6 +53,6 @@
   "repelStrength": 9.16855259273836,
   "linkStrength": 1,
   "linkDistance": 326,
-  "scale": 0.4444444444444444,
-  "close": true
+  "scale": 0.13168724279835387,
+  "close": false
 }

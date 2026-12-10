@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Items/Flying Broom.md",
+                "file": "Quests/Cordan's Star Research.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Flying Broom"
+              "title": "Cordan's Star Research"
             }
           }
         ]
@@ -166,19 +166,9 @@
               "icon": "lucide-list",
               "title": "Outline of Joe Bauers"
             }
-          },
-          {
-            "id": "d3800fa5564f50aa",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
-            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -193,47 +183,46 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "bases:Create new base": false
     }
   },
-  "active": "3bd21bc6e8309ec9",
+  "active": "1b68223990a6f798",
   "lastOpenFiles": [
-    "Items/Flying Broom.md",
-    "Untitled.md",
-    "Sessions/Session 10.md",
-    "Recaps/Session 10 Recap.md",
+    "Open Questions.md",
+    "Quests/Hlam's Warning.md",
+    "NPCs/Gwendolan.md",
+    "Quests/Rescue the Campestri.md",
     "Raw Notes/Session 10.md",
-    "NPCs/Skyhorn Lighthouse Keeper.md",
-    "NPCs/Captain Coppertree.md",
-    "00 Meta/Claude Note Steward.md",
-    "Recaps/Session 9 Recap.md",
-    "Raw Notes/Session 9.md",
-    "Quests/Find Azura Dawnveil.md",
-    "Locations/Skyhorn.md",
-    "Items/Zulpair Business Records.md",
-    "Items/Dawnveil Investigation Papers.md",
-    "NPCs/Dick's House Wizard.md",
-    "NPCs/Fuski and Springmaul.md",
-    "NPCs/Azura Dawnveil.md",
-    "Factions/Dawnveil Family.md",
     "Lore/Umberlee.md",
-    "Sessions/Session 9.md",
-    "Recaps/Session 8 Recap.md",
-    "Recaps/Session 7 Recap.md",
-    "Recaps/Session 6 Recap.md",
-    "Recaps/Session 5 Recap.md",
-    "NPCs/Arn Xalrondar.md",
-    "Recaps/Session 4 Recap.md",
-    "Plans",
-    "Events",
-    "Quests",
+    "Lore/Asmodeus.md",
+    "NPCs/Yalah Gralhund.md",
+    "NPCs/Yagra Stonefist.md",
+    "NPCs/Osvaldo Cassalanter.md",
+    "NPCs/Floon Blagmar.md",
+    "Lore/Tyr.md",
+    "Locations/Market.md",
+    "Items/Stone of Golorr.md",
+    "Lore/Intellect Devourer.md",
+    "Lore/Bagman's Bet.md",
+    "Lore/Campestri.md",
+    "Lore/Eilistraee.md",
+    "The Black Key/Bagman's Bet.md",
+    "The Black Key/The Black Key.md",
+    "The Black Key/Yearly Calendar.md",
+    "The Black Key/Tavern/Daily/1 - Beholder's Eye Darts.md",
+    "The Black Key/Tavern/Daily/1 - Axe at the Barrel.md",
+    "The Black Key/Tavern/Daily",
+    "The Black Key/Tavern",
+    "The Black Key/Spectator Betting.md",
+    "The Black Key/Proposition Betting.md",
+    "The Black Key/Other Venues/Arena/3 - Bell Hunt.md",
+    "The Black Key/Other Venues/Arena",
+    "The Black Key/Other Venues",
+    "The Black Key/Casino/Daily",
+    "The Black Key/Casino",
+    "The Black Key/Arena",
+    "The Black Key",
     "Sessions",
-    "Factions",
-    "Raw Notes/fvtt-Actor-twizzle-X2RoslrAWh7zbnGc.json",
-    "Raw Notes/fvtt-Actor-mr.-t-(tathlynd)-Ff5BDv9WOp0oULeE.json",
-    "Raw Notes/fvtt-Actor-lilith-d-gluv-AagCs132im3XAtKC.json",
-    "Raw Notes/fvtt-Actor-joe-bauers-OmHUuZQJ3NA9LULM.json",
-    "Raw Notes/fvtt-Actor-dick-mixon-SiFB59XyWusIGaO6.json"
+    "Recaps"
   ]
 }

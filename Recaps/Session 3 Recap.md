@@ -1,22 +1,13 @@
 ---
 type: recap
 session: 3
-source: Sessions/Session 3.md
+source: Raw Notes/Session 3.md
 tags:
   - recap
-  - session
 ---
 
 # Session 3 Recap
 
-Full notes: [[Session 3]] · All recaps: [[Recaps]]
+A Fireball killed a gnome and Zhentarim near [[Trollskull Manor]]. Dick found and turned in a [[Necklace of Fireballs]]. Speak with Dead revealed the gnome [[Dalakhar]] stole the [[Stone of Golorr]] from Xanathar and that the Zhentarim meant to take it to [[Gralhund Villa]]. A witness's sketch of a rooftop "puppet" resembles a Gond automaton.
 
-- **Renovation negotiations:** [[Dick Mixon]] persuaded the guilds to reduce [[Trollskull Manor]]'s total renovation cost to **1,000 gp**, citing [[Cordan]]'s assistance.
-- **Fireball attack:** A [[Fireball at Trollskull Manor|fireball exploded outside the manor]], killing a gnome, halflings, and people bearing [[Zhentarim]] tattoos. [[Barnabus Blastwind]] took charge of the investigation.
-- **Recovered evidence:** [[Twizzle]] found **five gems worth 500 gp total**. Dick secretly retrieved a necklace with two orange beads from a rain barrel; Twizzle later identified it as a [[Necklace of Fireballs]].
-- **Witness accounts:** [[Fala Legaliir]] saw a burned, cloaked man take something from the dead gnome and limp toward [[The Bent Nail]]. [[Jezrynne Hornraven]] saw a humanoid puppet on a rooftop throw something that caused the explosion.
-- **Evidence surrendered:** After Cordan warned against withholding evidence, Dick turned over the necklace and gems to the authorities and requested a sketch of the rooftop puppet.
-- **Dalakhar's testimony:** During Speak with Dead, [[Dalakhar]] said he had stolen the [[Stone of Golorr]] from [[Xanathar]]'s lair and intended to entrust it to the party. He suspected the Zhentarim had killed him.
-- **Zhentarim testimony:** Dick impersonated a Zhentarim member while questioning the dead sellswords. [[Bashekk Ortallis]] and [[Wern Malkrave]] named [[Gralhund Villa]] as the Stone's destination and [[Urstul Floxin]] as an associate. Their accounts conflicted about their main hideout: [[Darkhold Castle]] versus the sewers.
-- **Next leads:** [[Mr. T (Tathlynd)]] requested information on Gralhund Villa from [[Melannor Fellbranch]], but the response contained nothing of note. The [[Rooftop Puppet Sketch|puppet sketch]] resembled an automaton supplied by the [[Temple of Gond]] for the [[Day of Wonders]] parade.
-- **Unresolved:** The burned man's identity and the conflicting hideout accounts.
+Full notes: [[Session 3]].

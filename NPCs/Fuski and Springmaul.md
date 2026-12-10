@@ -1,20 +1,16 @@
 ---
-type: npc-group
+type: npc
 status: arrested
-source: Raw Notes/Session 9.md
+source:
+  - Raw Notes/Session 9.md
 tags:
   - npc
-  - guard
-  - dawnveil
 ---
 
 # Fuski and Springmaul
 
-Fuski and Springmaul were [[City Guard|guards]] involved in the attack on the [[Dawnveil Family]]. They gave [[Twizzle]] some information before [[Session 9]] and were later interrogated separately by [[Dick Mixon]], who was disguised as the captain of the guard.
+City guards involved in killing the Dawnveil family.
 
-Both confessed that [[Lord Zulpair]] sent money and notes instructing guards to provoke a fight with the Dawnveils. Their accounts established that the Dawnveils were legitimate merchants, their cargo logs were valid, and the pirate accusation was a cover story for murder.
-
-They implicated about a dozen guards. One said he needed money because his wife had a gambling addiction; the other expressed remorse and reported that other guards had admitted receiving similar payments. The source does not establish which statement belonged to which guard.
-
-Both were arrested along with the other named participants.
-
+- Twizzle first got information from them (end of [[Session 8]]).
+- Interrogated by Dick disguised as the guard captain: their superior told them a merchant family were secret pirates; then [[Lord Zulpair]] sent money and a note asking them to pick a fight. The ship's logs checked out; the "pirates" story covered it up. One needed the money because his wife has a gambling addiction; the other said, "I betrayed my creed."
+- Named about a dozen other guards; all were arrested.

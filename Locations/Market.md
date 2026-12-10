@@ -1,17 +1,19 @@
 ---
 type: location
-status: visited
+aliases:
+  - The Market
 source:
+  - Volo's Waterdeep Enchiridion
   - Raw Notes/Session 8.md
-  - Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion.md
+  - user answer 2026-12-09
 tags:
   - location
-  - waterdeep
 ---
 
 # Market
 
-The Market is a large public marketplace in Waterdeep's Castle Ward near [[The Black Key]].
+The [[Castle Ward]] Market, near [[The Black Key]], where Dick paid for free food during the grand opening ([[Session 8]]).
 
-For The Black Key's grand opening, banquet tables and vendor stalls were arranged here. [[Dick Mixon]] paid food vendors to serve everyone for free, while trinket sellers continued charging normally.
+## Public Background ([[Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion|Volo's Waterdeep Enchiridion]])
+- The Market in the [[Castle Ward]] is the largest market square in the North; stalls rent for 1 nib a day. The Cynosure, a former temple to Ao, stands at its edge.
 

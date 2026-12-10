@@ -1,15 +1,14 @@
 ---
-type: lore
-status: encountered
-source: Raw Notes/Session 7.md
+type: deity
+source:
+  - Raw Notes/Session 7.md
+  - Volo's Waterdeep Enchiridion
 tags:
-  - lore
   - deity
 ---
 
 # Tyr
 
-[[Lilith D Gluv]] appealed to Tyr for help protecting the [[Cassalanter Children|Cassalanter twins]]. Her prayer was followed by darkness and unnatural cold. Lilith concluded that she had angered Tyr and that he would not help, at least for now.
+God of justice. Lilith offered a greataxe at his temple and angered him; he will not help, "at least yet" ([[Session 7]]).
 
-The cause of Tyr's apparent anger is unknown.
-
+Volo: Waterdeep is "a city of laws molded by Tyr's spirit of justice"; his temple is the Halls of Justice in the [[Castle Ward]]. ([[Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion|Volo's Waterdeep Enchiridion]])
