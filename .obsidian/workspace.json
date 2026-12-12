@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Quests/Cordan's Star Research.md",
+                "file": "Raw Notes/Session 6.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cordan's Star Research"
+              "title": "Session 6"
             }
           }
         ]
@@ -177,6 +177,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -188,6 +189,9 @@
   },
   "active": "1b68223990a6f798",
   "lastOpenFiles": [
+    "Raw Notes/Session 5.md",
+    "Raw Notes/Session 4.md",
+    "Quests/Cordan's Star Research.md",
     "Open Questions.md",
     "Quests/Hlam's Warning.md",
     "NPCs/Gwendolan.md",
@@ -213,9 +217,6 @@
     "The Black Key/Tavern/Daily/1 - Axe at the Barrel.md",
     "The Black Key/Tavern/Daily",
     "The Black Key/Tavern",
-    "The Black Key/Spectator Betting.md",
-    "The Black Key/Proposition Betting.md",
-    "The Black Key/Other Venues/Arena/3 - Bell Hunt.md",
     "The Black Key/Other Venues/Arena",
     "The Black Key/Other Venues",
     "The Black Key/Casino/Daily",
