@@ -7,4 +7,4 @@ Dick unattuned from the Stone of Gollor and gave it to Cordan. He was not aware 
 
 The lighthouse was not lit when the party approached it. The group used Water Walking (ritually cast by Cordan on the ship) and entered through the water entrance, approaching the door they left through last time.
 
-The first room had an eelfolk scourge and 3 eelfolk hunters.
+The first room had an eelfolk scourge and 3 eelfolk.
