@@ -3,7 +3,7 @@ type: character
 status: player character
 source:
   - Raw Notes/fvtt-Actor-dick-mixon-SiFB59XyWusIGaO6.json
-  - Raw Notes/Session 1.md through Session 10.md
+  - Raw Notes/Session 1.md through Session 11.md
   - Codex folder (prior vault notes, including earlier user clarifications)
   - user answer 2026-12-09
 aliases:
@@ -83,6 +83,10 @@ Human noble bard who hired the [[Party]] and became [[Lords of Waterdeep|Open Lo
 
 ### [[Session 10]]
 - Teleported into [[Skyhorn]] with Cordan's help and spoke with the [[Skyhorn Lighthouse Keeper]].
+
+### [[Session 11]]
+- Got Cordan's message and brought the [[Skyhorn Lighthouse Keeper]] down from the top of the lighthouse.
+- Dimension Doored blindly toward the party, overshot into the eelfolk's room, and hid in a Fog Cloud the eelfolk could see through. Knocked unconscious along with the keeper; the party left with him after Twizzle's negotiation.
 
 ## Mechanical Snapshot
 

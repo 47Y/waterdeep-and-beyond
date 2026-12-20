@@ -3,7 +3,7 @@ type: character
 status: player character
 source:
   - Raw Notes/fvtt-Actor-lilith-d-gluv-AagCs132im3XAtKC.json
-  - Raw Notes/Session 1.md through Session 10.md
+  - Raw Notes/Session 1.md through Session 11.md
   - Codex folder (prior vault notes, including earlier user clarifications)
 tags:
   - character
@@ -50,6 +50,9 @@ Aasimar paladin and member of the [[Party]]; [[Dick Mixon]]'s declared ward.
 - Won an extremely close arena fight against [[Paradox]] by massive damage; Dick revived Paradox.
 - Received an [[Earring of Message]] and two [[Clockwork Amulet|Clockwork Amulets]] from Dick at the [[Dick's Investiture as Open Lord|investiture]].
 - Drew a [[Ring of Spell Storing]] in [[Bagman's Bet]] (separate from Dick's ring); it stayed with The Black Key.
+
+### [[Session 11]]
+- Caught by the Chain Lightning and knocked unconscious.
 
 ## Mechanical Snapshot
 

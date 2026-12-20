@@ -3,7 +3,7 @@ type: character
 status: player character
 source:
   - Raw Notes/fvtt-Actor-twizzle-X2RoslrAWh7zbnGc.json
-  - Raw Notes/Session 1.md through Session 10.md
+  - Raw Notes/Session 1.md through Session 11.md
   - Codex folder (prior vault notes, including earlier user clarifications)
   - user answer 2026-12-09
 tags:
@@ -37,7 +37,8 @@ Half-elf hexblade warlock and member of the [[Party]]; survivor of the [[Attack 
 ## Family
 
 - Family: the [[Dawnveil Family]]; Dawnveil is her family name. Whether "Twizzle" is her given name or a pseudonym: Unknown.
-- Grandmother: [[Azura Dawnveil]], survived the attack; last known to have been taken to [[Lord Zulpair]].
+- Grandmother: [[Azura Dawnveil]], survived the attack; taken to [[Lord Zulpair]] and rescued from beneath [[Skyhorn]] in [[Session 11]].
+- Family heirloom: the [[Dawnveil Family Cloak]], tied to the bloodline.
 - Twizzle says most of what the official investigation papers say about her family are lies.
 
 ## Campaign Events
@@ -64,6 +65,11 @@ Half-elf hexblade warlock and member of the [[Party]]; survivor of the [[Attack 
 - Drew a [[Wand of Fireballs]] in [[Bagman's Bet]]; it stayed with The Black Key.
 ### [[Session 9]]
 - Identified most of the Dawnveil investigation as lies; recognized [[Skyhorn]].
+
+### [[Session 11]]
+- Recognized her grandmother's voice in the eelfolk's deeper room; knocked unconscious by Lightning Bolt and Chain Lightning.
+- Convinced the eelfolk leader to let the party leave with Dick and her grandmother, [[Azura Dawnveil]].
+- Heard from Azura that the family was attacked for the [[Dawnveil Family Cloak]].
 
 ## Mechanical Snapshot
 

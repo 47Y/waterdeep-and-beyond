@@ -3,7 +3,7 @@ type: character
 status: player character
 source:
   - Raw Notes/fvtt-Actor-cordan-TTh10qFaWMjXwWVu.json
-  - Raw Notes/Session 1.md through Session 10.md
+  - Raw Notes/Session 1.md through Session 11.md
   - Codex folder (prior vault notes, including earlier user clarifications)
 aliases: []
 tags:
@@ -96,6 +96,11 @@ Eladrin druid (Circle of Stars) and member of the [[Party]]. See [[00 Meta/Claud
 - Flew to the top of Skyhorn with Dick and used Fey Step (Spring) to teleport Dick inside.
 - Asked the [[Skyhorn Lighthouse Keeper]] in Druidic what he was hiding, learning of a prisoner under a hidden trapdoor.
 - Sent the [[Flying Broom|broom]] down to [[Mr. T (Tathlynd)]] and fought the eelfolk from the top of the lighthouse.
+
+### [[Session 11]]
+- Knocked unconscious by Lightning Bolt and Chain Lightning; rolled a 20 on a death save and came back up.
+- Closed the door to the eelfolk room and sealed it with Entangle; messaged Dick that four were down.
+- Helped Mr. T get the party back on its feet.
 
 ## Mechanical Snapshot
 

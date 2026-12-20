@@ -18,5 +18,6 @@ tags:
 | [[Session 8]] | Investiture; Black Key opening; Bagman's Bet; Zulpair | [[Session 8 Recap]] |
 | [[Session 9]] | Zulpair's books; guards confess; voyage to Skyhorn | [[Session 9 Recap]] |
 | [[Session 10]] | Skyhorn lighthouse; eelfolk | [[Session 10 Recap]] |
+| [[Session 11]] | Cave beneath Skyhorn; Jade Lion crew; Azura rescued | [[Session 11 Recap]] |
 
 Source notes: `Raw Notes/Session N.md` (read-only).

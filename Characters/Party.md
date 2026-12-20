@@ -47,8 +47,9 @@ At [[Dick's Investiture as Open Lord]] Dick gave each companion an [[Earring of 
 - 30 gemstones (100 gp each) given up by [[Aurinax]]; the vault side-room treasure was also taken.
 - About 150 lb of [[Wyvern Hide]] left after the campestri rescue.
 
-## Current Situation (end of Session 10)
+## Current Situation (end of Session 11)
 
 - Dick is Open Lord of Waterdeep.
-- At [[Skyhorn]], investigating [[Lord Zulpair]] and searching for [[Azura Dawnveil]]. Twelve eelfolk defeated; a prisoner is restrained behind a hidden trapdoor in the basement.
+- Returned to [[Waterdeep]] from [[Skyhorn]] on [[Captain Coppertree]]'s ship with [[Azura Dawnveil]] and the rescued *Jade Lion* crew. The [[Eelfolk|eelfolk]] kept the [[Skyhorn Lighthouse Keeper]].
+- Azura says [[Lord Zulpair]] attacked her family for the [[Dawnveil Family Cloak]] (see [[Investigate Lord Zulpair]]).
 - Open leads: [[Investigate the Bank Robberies]], [[Hooded Observer at Bagman's Bet]], [[Hlam's Warning]].

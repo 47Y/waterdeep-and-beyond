@@ -3,7 +3,7 @@ type: character
 status: player character
 source:
   - Raw Notes/fvtt-Actor-mr.-t-(tathlynd)-Ff5BDv9WOp0oULeE.json
-  - Raw Notes/Session 1.md through Session 10.md
+  - Raw Notes/Session 1.md through Session 11.md
   - Codex folder (prior vault notes, including earlier user clarifications)
   - user answer 2026-12-09
 aliases:
@@ -68,6 +68,10 @@ Drow ranger who escaped drow society, member of the [[Party]] and the [[Emerald 
 - Did most of the damage to the water elemental (with Haste).
 ### [[Session 10]]
 - Flew up [[Skyhorn]] on the [[Flying Broom|broom]] Cordan sent down; dropped 30 feet down the hidden ladder and killed the last three eelfolk.
+
+### [[Session 11]]
+- The only one of the four in the line outside the door to stay standing after Lightning Bolt and Chain Lightning; helped Cordan get the party back up.
+- Kept watch in the crow's nest on the trip back, so missed Azura's story.
 
 ## Mechanical Snapshot
 

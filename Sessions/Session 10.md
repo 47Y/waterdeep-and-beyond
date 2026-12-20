@@ -8,7 +8,7 @@ tags:
 
 # Session 10
 
-Previous: [[Session 9]]. Recap: [[Session 10 Recap]].
+Previous: [[Session 9]]. Recap: [[Session 10 Recap]]. Next: [[Session 11]].
 
 A short session.
 

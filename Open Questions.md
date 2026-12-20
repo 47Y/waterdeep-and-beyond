@@ -30,7 +30,8 @@ Gaps and conflicts found while building the vault. Answer here or in the linked 
 - The remaining 10,000 gp of the 260,000 gp owed to the city.
 - [[Cassalanter Villa]] inventory (DM to provide).
 - Name and location of the [[Old Tower]]; location of [[Skyhorn]] and [[Mixon Manor]].
-- Who is restrained in Skyhorn's basement?
+- Who is restrained in Skyhorn's basement? Was it [[Azura Dawnveil]]?
+- [[Session 11]]: Was the Session 9 water elemental also sent by the eelfolk? How did Dick cast Dimension Door? Names of the *Jade Lion* captain/crew. Where is Azura now, and who holds the [[Dawnveil Family Cloak]]?
 - Has [[Trollskull Manor]] opened as a tavern?
 
 

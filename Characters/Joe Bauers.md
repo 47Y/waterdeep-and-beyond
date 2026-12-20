@@ -3,7 +3,7 @@ type: character
 status: player character
 source:
   - Raw Notes/fvtt-Actor-joe-bauers-OmHUuZQJ3NA9LULM.json
-  - Raw Notes/Session 1.md through Session 10.md
+  - Raw Notes/Session 1.md through Session 11.md
   - Codex folder (prior vault notes, including earlier user clarifications)
   - user answer 2026-12-09
 tags:
@@ -62,6 +62,9 @@ Human City Watch veteran, member of the [[Party]], and creator of [[The Black Ke
 ### [[Session 9]]
 - Met Cromley alone; agreed to retire, turning in his equipment, uniform and horn. In a poor mood afterward and deflected Cordan's questions.
 - Asked Cromley about [[Fuski and Springmaul]].
+
+### [[Session 11]]
+- Kicked in the door to the deeper room; knocked unconscious by Lightning Bolt and Chain Lightning.
 
 ## Mechanical Snapshot
 

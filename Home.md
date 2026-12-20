@@ -6,7 +6,7 @@ tags:
 
 # Waterdeep and Beyond
 
-D&D 5e (2014), milestone leveling. *Waterdeep: Dragon Heist* (Summer), planned to continue into *Waterdeep: Dungeon of the Mad Mage*. Current level: 5. Last session: [[Session 10]].
+D&D 5e (2014), milestone leveling. *Waterdeep: Dragon Heist* (Summer), planned to continue into *Waterdeep: Dungeon of the Mad Mage*. Current level: 5. Last session: [[Session 11]].
 
 ## Start Here
 - [[Party]] · [[Sessions]] · [[Recaps]] · [[Open Questions]]
@@ -16,7 +16,7 @@ D&D 5e (2014), milestone leveling. *Waterdeep: Dragon Heist* (Summer), planned t
 - [[Cordan]] · [[Dick Mixon]] · [[Joe Bauers]] · [[Lilith D Gluv]] · [[Mr. T (Tathlynd)]] · [[Twizzle]]
 
 ## Active Threads
-- [[Investigate Lord Zulpair]] / [[Find Azura Dawnveil]] at [[Skyhorn]]
+- [[Investigate Lord Zulpair]] ([[Dawnveil Family Cloak]]); the [[Skyhorn Lighthouse Keeper|lighthouse keeper]] left with the eelfolk at [[Skyhorn]]
 - [[Investigate the Bank Robberies]]
 - [[Hooded Observer at Bagman's Bet]]
 - [[Hlam's Warning]]
@@ -36,7 +36,7 @@ D&D 5e (2014), milestone leveling. *Waterdeep: Dragon Heist* (Summer), planned t
 - **Raw Notes**: source material (read-only).
 
 ## Sources
-- Session notes: `Raw Notes/Session 1–10.md`.
+- Session notes: `Raw Notes/Session 1–11.md`.
 - Mechanics: FoundryVTT exports in `Raw Notes` (level 2 snapshots).
 - Earlier user clarifications: read from the old Codex folder (not linked).
 - Public Waterdeep background: [[Raw Notes/Waterdeep_ Dragon Heist - Volo's Waterdeep Enchiridion|Volo's Waterdeep Enchiridion]].
