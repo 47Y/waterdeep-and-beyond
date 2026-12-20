@@ -3,6 +3,8 @@
 
 The party leveled up to level 6 and created a plan to return to the lighthouse cave and hopefully defeat the eelfolk that were left behind.
 
-Dick unattuned from the Stone of Gollor
+Dick unattuned from the Stone of Gollor and gave it to Cordan. He was not aware of the downsides of unattuning but managed to make the save. Cordan got the minor detriment of needing to eat and drink 6 times as much usual and the minor benefit of being able to cast Hunger of Hadar, rolling a d6 on casting with 1-5 requiring a new dawn to use the spell again.
 
 The lighthouse was not lit when the party approached it.
+
+The first room had an eelfolk stormcaller 
